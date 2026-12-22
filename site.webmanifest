@@ -1,0 +1,39 @@
+{
+  "name": "雪落平安夜 · 圣诞快乐",
+  "short_name": "雪落平安夜",
+  "description": "一份有雪、有音乐、有一封信的圣诞心意：拆开信封，玩四份小礼物，环球看六种圣诞，许一个心愿，再做一张专属明信片送给你想起的人。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#061612",
+  "theme_color": "#071a15",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

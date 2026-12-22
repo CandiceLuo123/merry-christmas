@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>圣诞快乐 · 愿所有温柔都奔你而来｜雪落平安夜</title>
+  <meta name="description" content="一份有雪、有音乐、有一封信的圣诞心意：拆开信封，玩四份小礼物，环球看六种圣诞，许一个心愿，再做一张专属明信片送给你想起的人。">
+  <meta name="theme-color" content="#071a15">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://candiceluo123.github.io/merry-christmas/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="雪落平安夜">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://candiceluo123.github.io/merry-christmas/">
+  <meta property="og:title" content="圣诞快乐 · 愿所有温柔都奔你而来">
+  <meta property="og:description" content="有一封信、一首歌和几份小惊喜，想在今晚慢慢拆给你看。">
+  <meta property="og:image" content="https://candiceluo123.github.io/merry-christmas/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="雪落平安夜 · 圣诞快乐，一封有音乐和雪的心意">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="圣诞快乐 · 愿所有温柔都奔你而来">
+  <meta name="twitter:description" content="有一封信、一首歌和几份小惊喜，想在今晚慢慢拆给你看。">
+  <meta name="twitter:image" content="https://candiceluo123.github.io/merry-christmas/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/noto-serif-sc-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js');
+      d.classList.add('js');
+      try {
+        var p = new URLSearchParams(location.search);
+        var seen = sessionStorage.getItem('xmas-entered') === '1';
+        if ((seen && !p.has('intro')) || (location.hash && !p.has('intro'))) d.classList.add('intro-skipped');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <noscript>
+    <style>
+      .intro, .music-dock, .snow-canvas { display: none !important; }
+      .site-header { position: absolute; opacity: 1 !important; }
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      .hero-desc--fallback { display: block !important; }
+    </style>
+  </noscript>
+
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- ============================================================
+       INTRO · the envelope
+  ============================================================ -->
+  <section class="intro" id="intro" role="dialog" aria-modal="true" aria-labelledby="introTitle">
+    <div class="intro-bg" aria-hidden="true">
+      <span class="intro-glow"></span>
+      <span class="intro-ornament intro-ornament--tl">12 · 25</span>
+      <span class="intro-ornament intro-ornament--br">NOËL</span>
+    </div>
+
+    <div class="intro-inner">
+      <div class="intro-top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 1.5c.9 6.3 4.2 9.6 10.5 10.5-6.3.9-9.6 4.2-10.5 10.5C11.1 16.2 7.8 12.9 1.5 12 7.8 11.1 11.1 7.8 12 1.5Z" fill="currentColor"/></svg>
+        </span>
+        <span>A LITTLE CHRISTMAS KEEPSAKE</span>
+        <span class="intro-top-year" data-year>2026</span>
+      </div>
+
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <form id="introForm" class="intro-form" novalidate>
+            <p class="eyebrow eyebrow--gold">12月25日 · 一份专程送给你的心意</p>
+            <h2 class="intro-title" id="introTitle">圣诞<span>快乐</span></h2>
+            <p class="intro-merry" aria-hidden="true">Merry Christmas</p>
+
+            <p class="intro-salutation">
+              亲爱的
+              <span class="intro-name-edit" id="introNameWrap">
+                <input id="introName" name="name" type="text" maxlength="12" placeholder="你的名字" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="怎么称呼你（可以不填）">
+              </span>
+              <span class="intro-name-static script" id="introTo" hidden>你</span>：
+            </p>
+
+            <p class="intro-from" id="introFromLine" hidden></p>
+
+            <p class="intro-desc">
+              冬天很冷，但今晚想认真地对你说一句：谢谢你又认真生活了一年。这里有封信、几份小惊喜、还有一个关于你的小愿望，想把它们慢慢拆给你看。
+            </p>
+
+            <div class="intro-actions">
+              <button class="btn btn-gold btn-lg" id="introOpen" type="submit">
+                <span>拆开这份心意</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="intro-skip" id="introSkip" type="button">先不拆，直接进去</button>
+            </div>
+
+            <p class="intro-note">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3Zm10-2a3 3 0 1 1-3-3 3 3 0 0 1 3 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              建议开着声音，让这首歌陪你一会儿
+            </p>
+          </form>
+        </div>
+
+        <div class="intro-stage">
+          <div class="intro-stage-glow" aria-hidden="true"></div>
+          <div class="envelope-wrap">
+            <svg class="sprig sprig--intro" viewBox="0 0 220 260" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M110 250C100 190 92 130 110 26"/>
+                <path d="M108 56C82 42 68 38 50 50c17 10 37 9 58 6ZM110 82c28-14 46-14 62-2-20 11-42 8-62 2ZM106 118c-28-11-44-8-60 6 22 9 41 3 60-6ZM108 152c30-12 48-9 60 6-24 8-42 1-60-6ZM102 190c-26-9-42-4-54 10 20 6 38 0 54-10ZM104 220c24-9 40-5 50 8-19 6-34 0-50-8Z"/>
+              </g>
+              <g fill="#d9554a">
+                <circle cx="66" cy="196" r="6"/><circle cx="80" cy="207" r="5"/><circle cx="58" cy="209" r="4.5"/>
+                <circle cx="154" cy="162" r="5.5"/><circle cx="166" cy="172" r="4.5"/>
+              </g>
+            </svg>
+
+            <div class="envelope" id="envelope" role="button" tabindex="0">
+              <span class="sr-only">拆开信封：给你的一封信</span>
+              <div class="env-back" aria-hidden="true"></div>
+              <div class="env-letter" aria-hidden="true">
+                <span class="env-letter-overline">MERRY CHRISTMAS</span>
+                <span class="env-letter-title">给你的一封信</span>
+                <span class="env-letter-line"></span>
+                <span class="env-letter-line env-letter-line--short"></span>
+                <span class="env-letter-sign script">—— 一个惦记你的人</span>
+              </div>
+              <div class="env-pocket" aria-hidden="true">
+                <div class="env-flap"></div>
+                <div class="env-seal">
+                  <svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><path d="M24 7c1.6 10 5.2 14 15 15-9.8 1-13.4 5-15 15-1.6-10-5.2-14-15-15 9.8-1 13.4-5 15-15Z" fill="currentColor"/></svg>
+                </div>
+              </div>
+              <div class="env-front" aria-hidden="true">
+                <span class="env-to">To. <b id="envTo">你</b></span>
+                <span class="env-stamp">
+                  <span class="env-stamp-inner">
+                    <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true"><path d="M20 4l4.6 9.8 10.6 1.4-7.8 7.3 2 10.7L20 28l-9.4 5.2 2-10.7-7.8-7.3 10.6-1.4L20 4Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                    <i>NORTH POLE</i>
+                  </span>
+                </span>
+                <span class="env-postmark" aria-hidden="true">
+                  <svg viewBox="0 0 120 120" width="74" height="74">
+                    <circle cx="60" cy="60" r="43" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                    <circle cx="60" cy="60" r="34" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="2 4"/>
+                    <text x="60" y="55" text-anchor="middle" font-size="10" letter-spacing="1.5" fill="currentColor">DEC 25</text>
+                    <text x="60" y="70" text-anchor="middle" font-size="8" letter-spacing="2" fill="currentColor">NORTH POLE</text>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+          <p class="intro-stage-note">点击信封，或按下右边的按钮</p>
+        </div>
+      </div>
+
+      <div class="intro-foot">
+        <span>雪落平安夜</span><span class="intro-foot-dot">·</span><span>一份会唱歌的圣诞贺卡</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HEADER
+  ============================================================ -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header-inner">
+      <a class="brand" href="#top" aria-label="雪落平安夜 · 回到开头">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 1.5c.9 6.3 4.2 9.6 10.5 10.5-6.3.9-9.6 4.2-10.5 10.5C11.1 16.2 7.8 12.9 1.5 12 7.8 11.1 11.1 7.8 12 1.5Z" fill="currentColor"/></svg>
+        <span>雪落平安夜</span>
+      </a>
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="#letter">信</a>
+        <a href="#gifts">小礼物</a>
+        <a href="#world">环球</a>
+        <a href="#wish">心愿</a>
+        <a href="#postcard">明信片</a>
+      </nav>
+      <a class="header-mail" href="#postcard" aria-label="寄一张明信片">
+        <span>寄一张明信片</span>
+        <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="top" aria-label="圣诞祝福">
+      <canvas class="hero-sky" id="heroSky" aria-hidden="true"></canvas>
+
+      <div class="aurora" aria-hidden="true">
+        <span class="aurora-ribbon aurora-ribbon--1"></span>
+        <span class="aurora-ribbon aurora-ribbon--2"></span>
+        <span class="aurora-ribbon aurora-ribbon--3"></span>
+      </div>
+
+      <button class="moon" id="moonBtn" type="button" aria-label="对月亮说声晚安">
+        <span class="moon-crater moon-crater--1"></span>
+        <span class="moon-crater moon-crater--2"></span>
+        <span class="moon-crater moon-crater--3"></span>
+      </button>
+
+      <button class="secret-star secret-star--hero" type="button" aria-label="夜空中最亮的一颗星">
+        <svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true">
+          <path class="star-glow" d="M32 3c2 17 10 25 27 29-17 4-25 12-27 29-2-17-10-25-27-29C22 28 30 20 32 3Z" fill="currentColor" opacity=".2"/>
+          <path d="M32 8c1.7 14.3 9 21.6 24 24-15 2.4-22.3 9.7-24 24-1.7-14.3-9-21.6-24-24 15-2.4 22.3-9.7 24-24Z" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <div class="santa-flight" aria-hidden="true">
+        <svg viewBox="0 0 230 90" width="180" height="70">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 58c16-15 38-19 54-11 8-13 23-18 33-11 10-11 27-12 37-3l13-8-3 14c6 6 8 14 6 22-14-6-29-6-43-1-16-8-35-7-49 2-16 8-34 8-48-4Z"/>
+            <path d="M76 50c4-15 2-25-8-36M56 36l-5-20M113 36c7-13 18-20 29-20M141 21l11-14M10 60l-7 6"/>
+          </g>
+          <g fill="currentColor">
+            <circle cx="9" cy="58" r="6"/><path d="M1 52l8-4 3 7Z"/>
+            <circle cx="68" cy="37" r="4"/><circle cx="108" cy="36" r="4"/>
+            <path d="M187 32l3-2 2 3-3 2Zm-20 8 3-2 2 3-3 2Z" opacity=".6"/>
+          </g>
+          <path d="M188 24l4-1M196 28l4-1M204 32l3-1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".4"/>
+        </svg>
+      </div>
+
+      <div class="hero-inner">
+        <p class="eyebrow eyebrow--gold hero-eyebrow" data-reveal>DEC 25 · WINTER NIGHT</p>
+        <p class="hero-kicker" data-reveal style="--d:.08s">亲爱的 <span class="script" data-name>你</span>，</p>
+        <h1 class="hero-title" data-reveal style="--d:.16s">愿所有温柔，<br><em>都奔你而来。</em></h1>
+
+        <p class="hero-desc" id="heroDesc" data-reveal style="--d:.24s">
+          雪落无声，炉火正暖。今夜不谈奔波与远方，只想把攒了一整年的惦记，折成一句轻轻的祝福：愿你被爱，也自在。
+        </p>
+
+        <blockquote class="hero-quote" id="heroQuote" data-reveal hidden>
+          <span class="hero-quote-label">来自 <span data-from>一个惦记你的人</span> 的留言</span>
+          <p id="heroQuoteText"></p>
+        </blockquote>
+
+        <div class="hero-actions" data-reveal style="--d:.32s">
+          <a class="btn btn-gold" href="#letter">
+            <span>读一读写给你的信</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <button class="btn btn-ghost music-cta" id="heroMusicBtn" type="button" aria-pressed="false">
+            <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="music-cta-label">听，雪落的声音</span>
+          </button>
+        </div>
+
+        <div class="hero-meta" data-reveal style="--d:.4s">
+          <span class="pill pill--countdown">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18 12h3M16.3 7.7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12 8l2.6 4.2L12 16l-2.6-3.8L12 8Z" fill="currentColor"/></svg>
+            <span data-countdown>距离圣诞还有 4 天</span>
+          </span>
+          <span class="hero-signed">一份手写的电子心意 · 请慢慢拆</span>
+        </div>
+      </div>
+
+      <a class="hero-scroll" href="#letter" aria-label="慢慢往下，阅读写给你的信">
+        <span>慢慢往下</span>
+        <i aria-hidden="true"></i>
+      </a>
+
+      <div class="hero-landscape" aria-hidden="true">
+        <img src="assets/art/hero-landscape.svg" alt="" width="1440" height="560" draggable="false">
+      </div>
+
+      <div class="section-curve curve-to-paper" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,48 C170,92 320,10 540,34 C730,55 870,95 1090,58 C1240,32 1350,12 1440,36 L1440,90 L0,90 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         LETTER · 见字如面
+    ============================================================ -->
+    <section class="letter section" id="letter">
+      <div class="wrap letter-layout">
+        <aside class="letter-aside" data-reveal>
+          <p class="eyebrow eyebrow--ink">01 · A LETTER</p>
+          <h2 class="letter-side-title">见字<br><em>如面</em></h2>
+          <p class="script letter-to">写给亲爱的 <span data-name>你</span></p>
+          <p class="letter-side-note">有些话，适合在热闹的节日里，<br>安安静静地说。</p>
+
+          <div class="candle" aria-hidden="true">
+            <svg viewBox="0 0 180 250" width="170" height="236">
+              <defs>
+                <radialGradient id="candleGlow" cx="50%" cy="35%" r="55%">
+                  <stop offset="0" stop-color="#ffd98f" stop-opacity=".62"/>
+                  <stop offset=".55" stop-color="#ffc66b" stop-opacity=".18"/>
+                  <stop offset="1" stop-color="#ffc66b" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="candleWax" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#f7ecd7"/><stop offset=".55" stop-color="#fff9ed"/><stop offset="1" stop-color="#e7d4b4"/>
+                </linearGradient>
+                <linearGradient id="candleBrass" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#a9763d"/><stop offset=".45" stop-color="#e8be7a"/><stop offset="1" stop-color="#9c6a34"/>
+                </linearGradient>
+              </defs>
+              <circle cx="90" cy="84" r="88" fill="url(#candleGlow)" class="candle-glow"/>
+              <ellipse cx="90" cy="228" rx="55" ry="9" fill="#bca98a" opacity=".45"/>
+              <path d="M48 198h84l-8 26c-2 6-7 8-13 8H69c-6 0-11-2-13-8l-8-26Z" fill="url(#candleBrass)"/>
+              <ellipse cx="90" cy="199" rx="43" ry="8" fill="#f0ca8d"/>
+              <ellipse cx="90" cy="197" rx="42" ry="7" fill="#8d5f31" opacity=".4"/>
+              <rect x="58" y="122" width="64" height="76" rx="10" fill="url(#candleWax)"/>
+              <ellipse cx="90" cy="124" rx="32" ry="8" fill="#fffaf0"/>
+              <path d="M62 126c2 14 0 30 5 42 3-18 2-32 4-42Z" fill="#f3e4cb"/>
+              <path d="M112 128c-1 9 1 19-3 29-2-12-1-20-2-29Z" fill="#ebd8b9"/>
+              <rect x="88" y="113" width="4" height="12" rx="2" fill="#4a3b32"/>
+              <path class="flame flame--outer" d="M90 50c15 21 24 33 24 46 0 15-11 26-24 26s-24-11-24-26c0-13 9-25 24-46Z" fill="#f3b14a"/>
+              <path class="flame flame--inner" d="M90 74c6 10 10 16 10 23 0 8-4 13-10 13s-10-5-10-13c0-7 4-13 10-23Z" fill="#fff1bd"/>
+              <ellipse cx="90" cy="111" rx="11" ry="4" fill="#f6c66d" opacity=".8"/>
+              <g fill="none" stroke="#b94c40" stroke-width="2.4" stroke-linecap="round" opacity=".9">
+                <path d="M148 208c17-10 26-9 38 2-12 8-25 5-38-2Z" fill="#3f6b54" stroke="none"/>
+                <path d="M150 210c14 3 25 8 32 18-12 0-22-7-32-18Z" fill="#345c47" stroke="none"/>
+                <path d="M154 208c6-8 15-12 22-11" stroke="#3f6b54" stroke-width="2"/>
+              </g>
+              <g fill="#c5483d"><circle cx="160" cy="214" r="5"/><circle cx="170" cy="219" r="4"/><circle cx="152" cy="218" r="3.5"/></g>
+            </svg>
+          </div>
+        </aside>
+
+        <article class="letter-sheet" data-reveal style="--d:.12s">
+          <span class="letter-tape" aria-hidden="true"></span>
+          <svg class="letter-sprig" viewBox="0 0 160 170" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M16 158C56 124 92 82 142 18"/>
+              <path d="M58 118C38 112 24 114 10 126c18 6 34 4 48-8ZM76 98c20 2 34-2 46-14-20-2-35 2-46 14ZM92 76C76 68 62 68 48 78c16 8 32 6 44-2ZM108 56c16 2 28-2 38-12-16-2-29 1-38 12ZM40 136c2-16-1-28-10-38-4 16-1 28 10 38ZM124 36c0-10-3-19-10-26-3 12 1 21 10 26Z"/>
+            </g>
+            <g fill="#b8483d"><circle cx="30" cy="131" r="3.4"/><circle cx="36" cy="139" r="3"/><circle cx="138" cy="17" r="3"/></g>
+          </svg>
+
+          <div class="letter-sheet-top">
+            <span>LETTER FROM A QUIET WINTER NIGHT</span>
+            <span>NO. 1225</span>
+          </div>
+
+          <p class="letter-salutation">亲爱的 <span class="script" data-name>你</span>：</p>
+
+          <div class="letter-body">
+            <p>见字如面。</p>
+            <p>又是一年冬天。不知道你最近过得好不好，是不是也偶尔在深夜里，悄悄消化那些没来得及说出口的疲惫。这一年你走了很远的路，也扛过了许多别人看不见的时刻。所以，在祝你圣诞快乐之前，我想先认真地跟你说一句：<mark>辛苦了，真的。</mark></p>
+            <p>圣诞并不是一个需要许愿才显得郑重的日子。它更像是冬天特意留出的一盏灯，提醒我们停一停，回头看看已经拥有的，也抱抱还在身边的人。如果今晚你恰好一个人，也没关系——雪落下来的时候，整座城市都在陪你安静；如果身边正好有人，记得把热饮分 TA 一半，也把“我在”说给 TA 听。</p>
+            <p>所以今晚，不用急着变得很厉害，也不用假装什么都不怕。吃一颗甜一点的糖，睡一个暖和的觉。愿你的袜子里没有烦恼，愿你的明天比今天多一点点光。往后的日子，平安喜乐也许太大了，那我就祝你：碗里有热汤，手边有暖灯，心里有牵挂的人，也被人好好牵挂着。</p>
+            <p>圣诞快乐，我最想祝福的你。</p>
+          </div>
+
+          <div class="letter-sign">
+            <span class="letter-sign-name">—— <span class="script" data-from>一个真心希望你好的人</span></span>
+            <span class="letter-sign-date"><span data-year>2026</span> 年 · 冬夜</span>
+          </div>
+
+          <p class="letter-ps"><span class="script">P.S.</span> 信读完了，下面还有四份小礼物，别急着走呀。</p>
+
+          <div class="letter-seal" aria-hidden="true"><span>平<br>安</span></div>
+        </article>
+      </div>
+
+      <div class="section-curve curve-to-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,54 C160,14 330,82 560,54 C780,28 930,4 1130,38 C1280,64 1370,44 1440,26 L1440,90 L0,90 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         GIFTS · 四份小礼物
+    ============================================================ -->
+    <section class="gifts section" id="gifts">
+      <div class="wrap">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow eyebrow--gold">02 · FOUR LITTLE GIFTS</p>
+          <h2 class="section-title">今晚的四份<span class="script-accent">小礼物</span></h2>
+          <p class="section-sub">不用按顺序，挑一份顺眼的先玩。<br class="br-desk">快乐这种事，从来没有标准流程。</p>
+        </header>
+
+        <div class="gift-grid">
+          <!-- 01 · tree -->
+          <article class="gift-card gift-card--tree" data-reveal>
+            <header class="gift-head">
+              <span class="gift-num">01</span>
+              <span class="gift-tag">点亮</span>
+            </header>
+            <h3 class="gift-title">种一棵会发光的圣诞树</h3>
+            <p class="gift-desc">每挂上一颗彩球，它就替你记住一个心愿。</p>
+
+            <div class="gift-stage tree-stage">
+              <div class="tree-scene" id="treeScene">
+                <div class="tree-halo" aria-hidden="true"></div>
+                <div class="tree-wrap">
+                  <svg class="tree-svg" viewBox="0 0 260 300" role="img" aria-label="一棵等待点亮的圣诞树">
+                    <defs>
+                      <linearGradient id="treeGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#2f7159"/><stop offset="1" stop-color="#123b2f"/>
+                      </linearGradient>
+                      <linearGradient id="potGrad" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0" stop-color="#8e3f35"/><stop offset=".55" stop-color="#c15b4c"/><stop offset="1" stop-color="#7e352d"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="130" cy="288" rx="82" ry="9" fill="#04120e" opacity=".5"/>
+                    <rect x="121" y="236" width="18" height="24" rx="2" fill="#6f4b35"/>
+                    <path d="M100 254h60l-8 30h-44Z" fill="url(#potGrad)"/>
+                    <rect x="95" y="248" width="70" height="13" rx="5" fill="#d06a5a"/>
+                    <path class="tree-tier" d="M130 48 168 112q-9 9-21 4-11 12-25 2-13 11-24-2-12 5-22-4Z" fill="url(#treeGrad)"/>
+                    <path class="tree-tier" d="M130 92 184 164q-10 10-24 4-14 14-30 2-16 12-30-4-10 6-24-4Z" fill="url(#treeGrad)"/>
+                    <path class="tree-tier" d="M130 138 202 224q-12 12-30 4-18 16-42 4-24 12-42-4-18 8-30-4Z" fill="url(#treeGrad)"/>
+                    <g fill="#e8f0eb" opacity=".86">
+                      <path d="M130 48c-5 10-12 18-19 26 7-4 13-3 19 2 5-6 10-8 17-9-6-6-12-12-17-19Z"/>
+                      <path d="M130 92c-7 12-16 22-26 30 10-4 19-2 26 4 8-7 16-9 25-10-9-7-18-15-25-24Z" opacity=".8"/>
+                      <path d="M130 138c-9 14-21 27-34 37 13-5 24-2 34 5 10-8 21-11 33-12-12-8-24-18-33-30Z" opacity=".72"/>
+                    </g>
+                    <path class="tree-garland" d="M92 104q38 34 76 0M86 158q44 44 90 0M74 214q56 46 112 0" fill="none" stroke="#f6d28d" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="1 8" opacity=".55"/>
+                    <path class="tree-star" d="M130 6l8 17.5 19 2.5-14 12.6 3.8 18.6L130 48.2l-16.8 9 3.8-18.6-14-12.6 19-2.5L130 6Z" fill="#756643"/>
+                  </svg>
+                  <div class="baubles" id="treeBaubles">
+                    <button class="bauble" type="button" data-word="平安" aria-label="挂上彩球：平安" aria-pressed="false" style="--x:43%;--y:32.5%;--c:#d9554a"><span>平安</span></button>
+                    <button class="bauble" type="button" data-word="喜乐" aria-label="挂上彩球：喜乐" aria-pressed="false" style="--x:59%;--y:34.5%;--c:#e7b96b"><span>喜乐</span></button>
+                    <button class="bauble" type="button" data-word="顺遂" aria-label="挂上彩球：顺遂" aria-pressed="false" style="--x:38%;--y:51%;--c:#f0e4cf"><span>顺遂</span></button>
+                    <button class="bauble" type="button" data-word="有光" aria-label="挂上彩球：有光" aria-pressed="false" style="--x:62%;--y:51%;--c:#8fc4c4"><span>有光</span></button>
+                    <button class="bauble" type="button" data-word="被爱" aria-label="挂上彩球：被爱" aria-pressed="false" style="--x:40%;--y:68%;--c:#e07b6d"><span>被爱</span></button>
+                    <button class="bauble" type="button" data-word="好梦" aria-label="挂上彩球：好梦" aria-pressed="false" style="--x:61%;--y:68%;--c:#e7b96b"><span>好梦</span></button>
+                  </div>
+                </div>
+                <div class="stage-sparkles" id="treeSparkles" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <p class="gift-result" id="treeResult" aria-live="polite">还差 6 颗彩球，树就能亮起来。</p>
+            <button class="gift-btn" id="treeBtn" type="button">
+              <span>挂上第一颗彩球</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </article>
+
+          <!-- 02 · snow globe -->
+          <article class="gift-card gift-card--globe" data-reveal style="--d:.08s">
+            <header class="gift-head">
+              <span class="gift-num">02</span>
+              <span class="gift-tag">摇晃</span>
+            </header>
+            <h3 class="gift-title">摇一摇水晶球</h3>
+            <p class="gift-desc">里面住着一个小小冬天，摇一摇，会落下一句悄悄话。</p>
+
+            <div class="gift-stage globe-stage">
+              <div class="globe-halo" aria-hidden="true"></div>
+              <button class="globe" id="globeBtn" type="button" aria-label="摇一摇水晶球，听一句悄悄话">
+                <span class="globe-glass">
+                  <span class="globe-scene">
+                    <svg viewBox="0 0 200 200" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="globeSky" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#173f3a"/><stop offset=".62" stop-color="#2b6a60"/><stop offset="1" stop-color="#7aa79b"/>
+                        </linearGradient>
+                      </defs>
+                      <rect width="200" height="200" fill="url(#globeSky)"/>
+                      <circle cx="144" cy="56" r="17" fill="#f6e4b8" opacity=".9"/>
+                      <circle cx="216" cy="90" r="90" fill="#8a5a5a" opacity=".12"/>
+                      <path d="M-10 128q52-42 110-10 50 26 110-12v100H-10Z" fill="#79a89b" opacity=".8"/>
+                      <path d="M84 120h38v30H84Z" fill="#9b4639"/>
+                      <path d="M78 120 103 94l25 26Z" fill="#6f2f2a"/>
+                      <path d="M100 120v-22l8-12 8 12v22Z" fill="#f8ecd2" opacity=".92"/>
+                      <rect x="97" y="134" width="11" height="16" rx="1.5" fill="#f4c66b"/>
+                      <rect x="137" y="112" width="6" height="20" fill="#5b3d2c"/>
+                      <path d="M140 72l16 28h-11l12 22h-34l12-22h-11Z" fill="#1c4d40"/>
+                      <path d="M128 122h24l6 10h-36Z" fill="#173b33"/>
+                      <path d="M48 104l13 22h-9l11 20H37l10-20h-9Z" fill="#1b4b3e"/>
+                      <path d="M48 146h-14l-5 8h34l-5-8Z" fill="#14362f"/>
+                      <path d="M-10 146q68-24 120-2 50 20 100 0v62H-10Z" fill="#e9f1ed"/>
+                      <path d="M-10 168q62-22 118-2 46 16 104-6v46H-10Z" fill="#cfe0d9"/>
+                      <path d="M92 160q18 6 34-2" stroke="#f7d794" stroke-width="2" fill="none" opacity=".7"/>
+                    </svg>
+                    <span class="globe-flakes" id="globeFlakes" aria-hidden="true"></span>
+                  </span>
+                  <span class="globe-shine" aria-hidden="true"></span>
+                </span>
+                <span class="globe-base" aria-hidden="true"><i>平安喜乐</i></span>
+              </button>
+            </div>
+
+            <p class="gift-result gift-result--quote" id="globeResult" aria-live="polite">“轻轻摇一摇，雪会告诉你一句话。”</p>
+            <button class="gift-btn" id="globeShakeBtn" type="button">
+              <span>摇一摇，下场雪</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </article>
+
+          <!-- 03 · fortune -->
+          <article class="gift-card gift-card--fortune" data-reveal style="--d:.16s">
+            <header class="gift-head">
+              <span class="gift-num">03</span>
+              <span class="gift-tag">抽取</span>
+            </header>
+            <h3 class="gift-title">抽一支今日圣诞签</h3>
+            <p class="gift-desc">好的签文不预测命运，只负责提醒你：日子值得慢慢过。</p>
+
+            <div class="gift-stage fortune-stage">
+              <div class="fortune-deck" aria-hidden="true">
+                <span class="deck-card deck-card--3"></span>
+                <span class="deck-card deck-card--2"></span>
+                <span class="deck-card deck-card--1"></span>
+              </div>
+              <div class="fortune-slip" id="fortuneSlip">
+                <span class="fortune-pin" aria-hidden="true"></span>
+                <div class="fortune-top">
+                  <span class="fortune-level" id="fortuneLevel">今日签</span>
+                  <span class="fortune-no" id="fortuneNo">NO. ?</span>
+                </div>
+                <p class="fortune-text" id="fortuneText">把今天的烦恼先放一放，抽一支签，看看冬天想对你说什么。</p>
+                <div class="fortune-tags">
+                  <span>宜 <b id="fortuneYi">深呼吸</b></span>
+                  <span>忌 <b id="fortuneJi">想太多</b></span>
+                </div>
+              </div>
+            </div>
+
+            <p class="gift-result" id="fortuneHint" aria-live="polite">共 12 支暖心签，每一支都只想你好。</p>
+            <button class="gift-btn" id="fortuneBtn" type="button">
+              <span>抽一支</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </article>
+
+          <!-- 04 · music box -->
+          <article class="gift-card gift-card--mbox" data-reveal style="--d:.24s">
+            <header class="gift-head">
+              <span class="gift-num">04</span>
+              <span class="gift-tag">聆听</span>
+            </header>
+            <h3 class="gift-title">摇响手摇八音盒</h3>
+            <p class="gift-desc">上紧发条，听一小段《铃儿响叮当》。小时候的快乐，其实一直没走远。</p>
+
+            <div class="gift-stage mbox-stage">
+              <div class="mbox-notes" aria-hidden="true"><span>♪</span><span>♫</span><span>♪</span><span>♬</span><span>♪</span></div>
+              <div class="mbox" id="mbox">
+                <div class="mbox-lights" id="mboxLights" aria-hidden="true">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="mbox-art">
+                  <svg viewBox="0 0 280 205" role="img" aria-label="一只打开盖子的手摇八音盒">
+                    <defs>
+                      <linearGradient id="mboxWood" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#9b513f"/><stop offset=".55" stop-color="#7a3b30"/><stop offset="1" stop-color="#55261f"/>
+                      </linearGradient>
+                      <linearGradient id="mboxLid" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#a95c47"/><stop offset="1" stop-color="#6b3128"/>
+                      </linearGradient>
+                      <linearGradient id="mboxCream" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#fbf2e0"/><stop offset="1" stop-color="#e7d2ad"/>
+                      </linearGradient>
+                      <linearGradient id="mboxGold" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#f8d996"/><stop offset=".55" stop-color="#d9a556"/><stop offset="1" stop-color="#a47133"/>
+                      </linearGradient>
+                    </defs>
+                    <ellipse cx="138" cy="190" rx="112" ry="11" fill="#03100c" opacity=".55"/>
+                    <!-- open lid -->
+                    <path d="M58 84 98 22l150 12-34 58Z" fill="url(#mboxLid)"/>
+                    <path d="M76 78 108 36l124 10-26 42Z" fill="url(#mboxCream)"/>
+                    <path d="M101 68l14 2-6 10Z" fill="#c14b40" opacity=".85"/>
+                    <path d="M196 58c1.4 6.3 4.4 9.3 10.6 10.6-6.2 1.4-9.2 4.4-10.6 10.6-1.4-6.2-4.4-9.2-10.6-10.6 6.2-1.3 9.2-4.3 10.6-10.6Z" fill="#dca858"/>
+                    <!-- comb / cylinder -->
+                    <path d="M78 76q60-10 122 4v12q-62-13-122-4Z" fill="url(#mboxGold)"/>
+                    <g stroke="#8f622b" stroke-width="1.2" opacity=".65">
+                      <path d="M92 77v11M108 76v11M124 75v12M140 75v12M156 76v12M172 77v12M188 79v11"/>
+                    </g>
+                    <!-- body -->
+                    <rect x="50" y="88" width="188" height="88" rx="11" fill="url(#mboxWood)"/>
+                    <rect x="50" y="88" width="188" height="16" rx="8" fill="#b96b54" opacity=".72"/>
+                    <rect x="66" y="112" width="156" height="50" rx="8" fill="none" stroke="#e7b96b" stroke-width="1.3" opacity=".55"/>
+                    <path d="M86 137c1.2 5 3.5 7.3 8.5 8.5-5 1.2-7.3 3.5-8.5 8.5-1.2-5-3.5-7.3-8.5-8.5 5-1.2 7.3-3.5 8.5-8.5Z" fill="#f1cb86" opacity=".8"/>
+                    <text x="144" y="133" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="19" fill="#f5ddb0" letter-spacing="1.5">Jingle Bells</text>
+                    <text x="144" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.5" fill="#e9bb79" letter-spacing="2.4">MUSIC BOX · EST. 1225</text>
+                    <rect x="72" y="176" width="22" height="9" rx="4" fill="#3f1d18"/>
+                    <rect x="194" y="176" width="22" height="9" rx="4" fill="#3f1d18"/>
+                    <!-- hinges -->
+                    <rect x="72" y="84" width="20" height="8" rx="3" fill="url(#mboxGold)"/>
+                    <rect x="196" y="88" width="20" height="8" rx="3" fill="url(#mboxGold)"/>
+                    <!-- crank -->
+                    <g class="mbox-crank">
+                      <rect x="232" y="125" width="28" height="6" rx="3" fill="url(#mboxGold)"/>
+                      <circle cx="264" cy="122" r="9" fill="#f6d28d"/>
+                      <circle cx="264" cy="122" r="4" fill="#b78242"/>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <p class="gift-result gift-result--lyric" id="mboxResult" aria-live="polite">♪ 把发条拧紧，音乐就醒了。</p>
+            <button class="gift-btn" id="mboxBtn" type="button">
+              <span>摇一摇，听一小段</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </article>
+        </div>
+
+        <p class="gifts-footnote" data-reveal>玩累了也没关系，礼物会一直在这里，等你下次路过。</p>
+      </div>
+
+      <div class="section-curve curve-to-paper" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,42 C190,88 350,8 560,30 C760,52 900,92 1110,56 C1260,30 1360,16 1440,38 L1440,90 L0,90 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WORLD · 环球圣诞夜
+    ============================================================ -->
+    <section class="world section" id="world">
+      <div class="wrap">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--ink">03 · CHRISTMAS AROUND THE WORLD</p>
+            <h2 class="section-title">同一片夜色，<br><span class="script-accent">六种</span>过圣诞的方式</h2>
+          </div>
+          <p class="section-sub">世界很大，过法很多。有人围着炉火读书，有人顶着太阳去海边。但无论在哪里，大家今晚想的其实是同一件事——和在乎的人，好好在一起。</p>
+        </header>
+
+        <div class="world-deck" id="worldDeck" data-reveal style="--d:.1s">
+          <div class="world-viewport" id="worldViewport" aria-roledescription="轮播" aria-label="世界各地的圣诞习俗">
+            <!-- 1 · Finland -->
+            <article class="world-slide is-active" data-index="0" aria-hidden="false">
+              <div class="world-art" style="--art-bg:#123b33">
+                <img src="assets/art/world-finland.svg" alt="芬兰北极圈里的雪夜：极光、红色小木屋和松林" width="640" height="520" draggable="false">
+                <span class="world-postmark" aria-hidden="true"><b>FIN</b><i>66°33′N</i></span>
+                <span class="world-art-caption">POSTCARD 01 · ROVANIEMI</span>
+              </div>
+              <div class="world-info">
+                <div class="world-topline">
+                  <span class="world-count">01 <i>/ 06</i></span>
+                  <span class="world-greeting">Hyvää joulua!</span>
+                </div>
+                <p class="world-place"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.6" r="2.4" fill="currentColor"/></svg>芬兰 · 罗瓦涅米</p>
+                <h3 class="world-title">在北极圈上，给圣诞老人寄封信</h3>
+                <p class="world-body">罗瓦涅米正好坐落在北极圈上，这里的圣诞老人邮局每天都会收到来自世界各地的信，盖上特别的北极圈邮戳。芬兰人的平安夜也离不开桑拿和一碗热腾腾的圣诞粥——粥里藏着一颗杏仁，吃到的人，据说来年会走好运。</p>
+                <ul class="world-tags"><li>北极圈邮戳</li><li>圣诞粥里的杏仁</li></ul>
+              </div>
+            </article>
+
+            <!-- 2 · Iceland -->
+            <article class="world-slide" data-index="1" aria-hidden="true" inert>
+              <div class="world-art" style="--art-bg:#3a2f3f">
+                <img src="assets/art/world-iceland.svg" alt="冰岛冬夜的小客厅：扶手椅、一摞书、热可可和窗外的雪" width="640" height="520" loading="lazy" draggable="false">
+                <span class="world-postmark" aria-hidden="true"><b>ISL</b><i>64°08′N</i></span>
+                <span class="world-art-caption">POSTCARD 02 · REYKJAVÍK</span>
+              </div>
+              <div class="world-info">
+                <div class="world-topline">
+                  <span class="world-count">02 <i>/ 06</i></span>
+                  <span class="world-greeting">Gleðileg jól!</span>
+                </div>
+                <p class="world-place"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.6" r="2.4" fill="currentColor"/></svg>冰岛 · 雷克雅未克</p>
+                <h3 class="world-title">把平安夜，过成一场读书马拉松</h3>
+                <p class="world-body">冰岛人把圣诞季的购书热潮叫作 Jólabókaflóð——“圣诞书潮”。平安夜，许多家庭会互赠书籍，然后各自捧一杯热可可、窝进沙发或被窝，安安静静读到睡着。没有比“今晚只读书”更奢侈的礼物了。</p>
+                <ul class="world-tags"><li>Jólabókaflóð</li><li>书与热可可</li></ul>
+              </div>
+            </article>
+
+            <!-- 3 · Japan -->
+            <article class="world-slide" data-index="2" aria-hidden="true" inert>
+              <div class="world-art" style="--art-bg:#2b2b45">
+                <img src="assets/art/world-japan.svg" alt="日本平安夜的餐桌：炸鸡桶、草莓奶油蛋糕和窗外的城市灯火" width="640" height="520" loading="lazy" draggable="false">
+                <span class="world-postmark" aria-hidden="true"><b>JPN</b><i>35°41′N</i></span>
+                <span class="world-art-caption">POSTCARD 03 · TOKYO</span>
+              </div>
+              <div class="world-info">
+                <div class="world-topline">
+                  <span class="world-count">03 <i>/ 06</i></span>
+                  <span class="world-greeting">メリークリスマス！</span>
+                </div>
+                <p class="world-place"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.6" r="2.4" fill="currentColor"/></svg>日本 · 东京</p>
+                <h3 class="world-title">平安夜的炸鸡，要提前几周预订</h3>
+                <p class="world-body">在日本，圣诞夜最深入人心的画面不是火鸡，而是一桶炸鸡。上世纪七十年代，肯德基把“圣诞就要吃炸鸡”变成了流行，如今热门套餐常常要提前预订。孩子们的另一半期待，则是一块铺满草莓的奶油蛋糕。</p>
+                <ul class="world-tags"><li>圣诞炸鸡</li><li>草莓奶油蛋糕</li></ul>
+              </div>
+            </article>
+
+            <!-- 4 · Mexico -->
+            <article class="world-slide" data-index="3" aria-hidden="true" inert>
+              <div class="world-art" style="--art-bg:#7b2e2d">
+                <img src="assets/art/world-mexico.svg" alt="墨西哥瓦哈卡的萝卜之夜：彩旗、雕成小人的红萝卜和万寿菊" width="640" height="520" loading="lazy" draggable="false">
+                <span class="world-postmark" aria-hidden="true"><b>MEX</b><i>17°03′N</i></span>
+                <span class="world-art-caption">POSTCARD 04 · OAXACA</span>
+              </div>
+              <div class="world-info">
+                <div class="world-topline">
+                  <span class="world-count">04 <i>/ 06</i></span>
+                  <span class="world-greeting">¡Feliz Navidad!</span>
+                </div>
+                <p class="world-place"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.6" r="2.4" fill="currentColor"/></svg>墨西哥 · 瓦哈卡</p>
+                <h3 class="world-title">把萝卜，雕成一整座童话镇</h3>
+                <p class="world-body">每年 12 月 23 日，墨西哥瓦哈卡会迎来“萝卜之夜”（Noche de Rábanos）。手艺人把普普通通的红萝卜雕成人物、动物和传说场景，摆满广场供人欣赏。这项从 1897 年延续至今的传统，让最普通的食材也有了节日的魔法。</p>
+                <ul class="world-tags"><li>Noche de Rábanos</li><li>1897 年至今</li></ul>
+              </div>
+            </article>
+
+            <!-- 5 · Australia -->
+            <article class="world-slide" data-index="4" aria-hidden="true" inert>
+              <div class="world-art" style="--art-bg:#e7b56b">
+                <img src="assets/art/world-australia.svg" alt="澳大利亚的盛夏圣诞：阳光、海浪、沙滩遮阳伞、冲浪板和烤虾" width="640" height="520" loading="lazy" draggable="false">
+                <span class="world-postmark" aria-hidden="true"><b>AUS</b><i>33°52′S</i></span>
+                <span class="world-art-caption">POSTCARD 05 · SYDNEY</span>
+              </div>
+              <div class="world-info">
+                <div class="world-topline">
+                  <span class="world-count">05 <i>/ 06</i></span>
+                  <span class="world-greeting">Merry Christmas!</span>
+                </div>
+                <p class="world-place"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.6" r="2.4" fill="currentColor"/></svg>澳大利亚 · 悉尼</p>
+                <h3 class="world-title">短袖、海滩和阳光下的圣诞</h3>
+                <p class="world-body">当北半球围着炉火看雪，澳大利亚正处在盛夏。人们穿着短袖去海边游泳、和家人朋友烧烤，桌上摆着冷肉、海鲜和樱桃。对南半球的人来说，歌里那句“白色圣诞”，反倒成了最遥远的小愿望。</p>
+                <ul class="world-tags"><li>盛夏圣诞</li><li>海边烧烤</li></ul>
+              </div>
+            </article>
+
+            <!-- 6 · China -->
+            <article class="world-slide" data-index="5" aria-hidden="true" inert>
+              <div class="world-art" style="--art-bg:#8f3833">
+                <img src="assets/art/world-china.svg" alt="一只包着彩纸、系着红丝带的中国平安果，旁边是窗花和暖灯" width="640" height="520" loading="lazy" draggable="false">
+                <span class="world-postmark" aria-hidden="true"><b>CHN</b><i>平安夜</i></span>
+                <span class="world-art-caption">POSTCARD 06 · A PING AN APPLE</span>
+              </div>
+              <div class="world-info">
+                <div class="world-topline">
+                  <span class="world-count">06 <i>/ 06</i></span>
+                  <span class="world-greeting">圣诞快乐！</span>
+                </div>
+                <p class="world-place"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 21s7-6.1 7-11.4A7 7 0 0 0 5 9.6C5 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.6" r="2.4" fill="currentColor"/></svg>中国 · 平安夜</p>
+                <h3 class="world-title">一颗苹果，藏着中国人的平安心愿</h3>
+                <p class="world-body">平安夜送苹果，是很有中国特色的圣诞浪漫。“苹”与“平”同音，一颗红彤彤的苹果包上彩纸，就成了“平安果”。不管这个习惯最初从哪里来，它想说的话都很朴素：新的一年，愿你平平安安。</p>
+                <ul class="world-tags"><li>平安果</li><li>“苹”与“平”</li></ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="world-controls">
+            <button class="circle-btn" id="worldPrev" type="button" aria-label="上一个地方">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="world-dots" id="worldDots" role="group" aria-label="选择明信片">
+              <button type="button" class="world-dot is-active" aria-label="芬兰 · 罗瓦涅米" aria-current="true" data-go="0"></button>
+              <button type="button" class="world-dot" aria-label="冰岛 · 雷克雅未克" data-go="1"></button>
+              <button type="button" class="world-dot" aria-label="日本 · 东京" data-go="2"></button>
+              <button type="button" class="world-dot" aria-label="墨西哥 · 瓦哈卡" data-go="3"></button>
+              <button type="button" class="world-dot" aria-label="澳大利亚 · 悉尼" data-go="4"></button>
+              <button type="button" class="world-dot" aria-label="中国 · 平安夜" data-go="5"></button>
+            </div>
+            <span class="world-counter" aria-hidden="true"><b id="worldCurrent">01</b><i>/ 06</i></span>
+            <button class="circle-btn" id="worldNext" type="button" aria-label="下一个地方">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <p class="sr-only" id="worldLive" aria-live="polite"></p>
+        </div>
+
+        <p class="world-footnote" data-reveal>世界那么大，愿有人陪你看；也愿你一个人时，照样把日子过得热气腾腾。</p>
+      </div>
+
+      <div class="section-curve curve-to-wish" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,50 C160,12 330,78 540,52 C760,26 900,6 1100,40 C1260,66 1360,40 1440,22 L1440,90 L0,90 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WISH · 把心愿挂在星星上
+    ============================================================ -->
+    <section class="wish section" id="wish">
+      <div class="wish-bg" aria-hidden="true">
+        <div class="wish-stars" id="wishStars"></div>
+        <div class="wish-aurora"><i></i><i></i><i></i></div>
+        <div class="wish-horizon"></div>
+        <svg class="wish-pines" viewBox="0 0 1440 180" preserveAspectRatio="none">
+          <path d="M0 180V132l28-26 24 20 22-34 30 42 26-24 20 28 24-46 34 58 28-22 26 34 28-42 26 28 22-18 26 24 22-36 30 40 26-24 24 30 28-42 28 50 28-26 26 34 26-22 26 20 28-34 24 26 26-14 26 26v32Z" fill="#08201a"/>
+          <path d="M0 180v-30l38-20 20 16 30-24 28 28 26-18 30 24 24-26 34 32 28-20 28 24 26-28 32 30 32-22 26 20 28-26 28 28 32-18 28 20 28-30 30 32 30-20 27 20 25-24 28 28 28-18 27 22 30-28 28 26 28-16 26 20v34Z" fill="#061712"/>
+        </svg>
+      </div>
+      <span class="shooting-star shooting-star--1" aria-hidden="true"></span>
+      <span class="shooting-star shooting-star--2" aria-hidden="true"></span>
+
+      <button class="secret-star secret-star--wish" type="button" aria-label="夜空里的一颗亮星">
+        <svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><path d="M32 6c1.8 15.4 9.8 23.4 26 26-16.2 2.6-24.2 10.6-26 26-1.8-15.4-9.8-23.4-26-26 16.2-2.6 24.2-10.6 26-26Z" fill="currentColor"/></svg>
+      </button>
+
+      <div class="wrap wish-inner">
+        <header class="section-head section-head--center" data-reveal>
+          <p class="eyebrow eyebrow--gold">04 · A WISH UPON A STAR</p>
+          <h2 class="section-title">把心愿，轻轻挂在<br class="br-mobile">今晚的星星上</h2>
+          <p class="section-sub">不用很大，也不用很了不起。哪怕只是“明天想吃一顿热乎的”，也值得被今晚的夜空认真收下。</p>
+        </header>
+
+        <form class="wish-form" id="wishForm" novalidate data-reveal style="--d:.1s">
+          <label class="sr-only" for="wishInput">写下你的小愿望</label>
+          <div class="wish-input-wrap">
+            <span class="wish-input-star" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 2.5c.8 5.8 3.9 8.9 9.7 9.7-5.8.8-8.9 3.9-9.7 9.7-.8-5.8-3.9-8.9-9.7-9.7C8.1 11.4 11.2 8.3 12 2.5Z" fill="currentColor"/></svg>
+            </span>
+            <input id="wishInput" name="wish" type="text" maxlength="26" placeholder="写下你的小愿望…" autocomplete="off" enterkeyhint="send">
+            <button class="btn btn-gold wish-submit" id="wishSubmit" type="submit">
+              <span>挂上夜空</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3v15M6 10l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="wish-help">
+            <span>愿望只悄悄存在你的浏览器里，不会被别人看见。</span>
+            <button type="button" id="wishBorrow">不知道写什么？借我一个愿望</button>
+          </div>
+        </form>
+
+        <p class="wish-result" id="wishResult" role="status" aria-live="polite"></p>
+
+        <div class="wish-field-wrap" data-reveal style="--d:.18s">
+          <p class="wish-field-label"><span class="star-dot" aria-hidden="true"></span> 今晚的夜空里，亮着 <b id="wishCount">3</b> 颗心愿星</p>
+          <div class="wish-field" id="wishField">
+            <span class="wish-pill wish-pill--seed">愿家人无病无灾，朋友常在</span>
+            <span class="wish-pill wish-pill--seed">愿明年比今年更自由一点</span>
+            <span class="wish-pill wish-pill--seed">愿每个晚归的人，都有一盏灯在等</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-curve curve-to-paper" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,48 C170,92 320,10 540,34 C730,55 870,95 1090,58 C1240,32 1350,12 1440,36 L1440,90 L0,90 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         POSTCARD · 把祝福寄给一个你想起的人
+    ============================================================ -->
+    <section class="postcard section" id="postcard">
+      <div class="wrap">
+        <header class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--ink">05 · SEND A LITTLE WARMTH</p>
+            <h2 class="section-title">把这份心意，<br>寄给一个<span class="script-accent">你想起的人</span></h2>
+          </div>
+          <p class="section-sub">挑一句想说的话，做一张专属明信片。可以存成图片发给 TA，也可以复制链接——TA 打开后，会看到一份写着自己名字的圣诞祝福。</p>
+        </header>
+
+        <div class="postcard-layout">
+          <form class="card-form" id="cardForm" novalidate data-reveal>
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label" for="cardTo">收件人</label>
+                <input id="cardTo" type="text" maxlength="10" placeholder="TA 的名字或昵称" autocomplete="off" spellcheck="false">
+              </div>
+              <div class="field">
+                <label class="field-label" for="cardFrom">落款</label>
+                <input id="cardFrom" type="text" maxlength="10" placeholder="你的名字（可不填）" autocomplete="off" spellcheck="false">
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label class="field-label" for="cardMsg">想对 TA 说的话</label>
+                <span class="char-count"><b id="cardCount">0</b> / 64</span>
+              </div>
+              <div class="style-chips" id="styleChips" role="group" aria-label="选择祝福语气">
+                <button type="button" class="chip is-active" data-style="gentle" aria-pressed="true">温柔</button>
+                <button type="button" class="chip" data-style="playful" aria-pressed="false">俏皮</button>
+                <button type="button" class="chip" data-style="poetic" aria-pressed="false">诗意</button>
+                <button type="button" class="chip" data-style="sincere" aria-pressed="false">真挚</button>
+              </div>
+              <textarea id="cardMsg" rows="3" maxlength="64" placeholder="写一句想对 TA 说的话吧…" spellcheck="false"></textarea>
+            </div>
+
+            <div class="field">
+              <span class="field-label" id="themeLabel">挑一张明信片配色</span>
+              <div class="theme-picker" id="themePicker" role="radiogroup" aria-labelledby="themeLabel">
+                <button type="button" class="theme-option is-active" data-theme-opt="pine" role="radio" aria-checked="true">
+                  <span class="theme-swatch theme-swatch--pine" aria-hidden="true"></span>松夜
+                </button>
+                <button type="button" class="theme-option" data-theme-opt="candle" role="radio" aria-checked="false" tabindex="-1">
+                  <span class="theme-swatch theme-swatch--candle" aria-hidden="true"></span>炉火
+                </button>
+                <button type="button" class="theme-option" data-theme-opt="snow" role="radio" aria-checked="false" tabindex="-1">
+                  <span class="theme-swatch theme-swatch--snow" aria-hidden="true"></span>初雪
+                </button>
+              </div>
+            </div>
+
+            <div class="card-actions">
+              <button class="btn btn-dark" id="cardDownload" type="button">
+                <span>保存明信片图片</span>
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button class="btn btn-outline" id="cardCopy" type="button">
+                <span>复制祝福链接</span>
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.4 1.4M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.4-1.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </button>
+            </div>
+            <p class="card-form-note">
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              复制链接后直接发给 TA，TA 打开就是写着自己名字的专属页面。
+            </p>
+          </form>
+
+          <div class="card-preview-wrap" data-reveal style="--d:.12s">
+            <div class="preview-bar"><span>LIVE PREVIEW</span><span>明信片 · 实时预览</span></div>
+            <div class="postcard-scene">
+              <svg class="scene-sprig scene-sprig--a" viewBox="0 0 140 190" aria-hidden="true">
+                <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M24 182C48 122 76 68 118 14"/>
+                  <path d="M64 116C44 110 28 114 12 130c22 4 40 0 52-14ZM82 86c20 4 38 0 52-16-22-2-40 4-52 16ZM98 54c14 6 28 4 42-8-14-4-30-2-42 8ZM46 148c0-18-6-32-20-44-2 20 4 34 20 44Z"/>
+                </g>
+                <g fill="currentColor"><circle cx="31" cy="124" r="4"/><circle cx="37" cy="133" r="3"/></g>
+              </svg>
+              <svg class="scene-sprig scene-sprig--b" viewBox="0 0 140 190" aria-hidden="true">
+                <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                  <path d="M116 182C92 122 64 68 22 14"/>
+                  <path d="M76 116c20-6 36-2 52 14-22 4-40 0-52-14ZM58 86c-20 4-38 0-52-16 22-2 40 4 52 16ZM42 54c-14 6-28 4-42-8 14-4 30-2 42 8Z"/>
+                </g>
+                <g fill="currentColor"><circle cx="109" cy="124" r="4"/><circle cx="103" cy="133" r="3"/></g>
+              </svg>
+
+              <div class="postcard-preview" id="pcPreview" data-theme="pine" aria-label="明信片实时预览">
+                <img class="pc-art pc-art--pine" src="assets/art/postcard-pine.svg" alt="" aria-hidden="true" draggable="false">
+                <img class="pc-art pc-art--candle" src="assets/art/postcard-candle.svg" alt="" aria-hidden="true" loading="lazy" draggable="false">
+                <img class="pc-art pc-art--snow" src="assets/art/postcard-snow.svg" alt="" aria-hidden="true" loading="lazy" draggable="false">
+                <span class="pc-frame" aria-hidden="true"></span>
+
+                <div class="pc-stamp" aria-hidden="true">
+                  <span class="pc-stamp-star">✦</span>
+                  <b>25</b>
+                  <i>DEC</i>
+                </div>
+                <div class="pc-postmark" aria-hidden="true">
+                  <span>NORTH POLE</span>
+                  <b>25 · 12</b>
+                  <i>GREETINGS</i>
+                </div>
+
+                <div class="pc-content">
+                  <p class="pc-overline">A CHRISTMAS POSTCARD</p>
+                  <p class="pc-title">Merry Christmas</p>
+                  <p class="pc-salute">亲爱的 <span id="pcTo">你</span>：</p>
+                  <p class="pc-msg" id="pcMsg">愿这个冬天，有人问你粥可温，有人陪你立黄昏。圣诞快乐，愿你被世界温柔以待。</p>
+                  <div class="pc-foot">
+                    <span class="pc-sign">—— <span id="pcFrom">一个惦记你的人</span></span>
+                    <span class="pc-date"><span data-year>2026</span> · 12 · 25</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="preview-caption">把想说的话留在卡片上，其余的交给我。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-curve curve-to-footer" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,36 C190,8 340,70 560,58 C800,44 930,6 1130,28 C1280,44 1360,52 1440,34 L1440,90 L0,90 Z"/></svg>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER · 晚安，好梦
+  ============================================================ -->
+  <footer class="site-footer" id="goodnight">
+    <div class="wrap footer-inner">
+      <p class="eyebrow eyebrow--gold footer-eyebrow" data-reveal>AND THAT'S ALL FOR TONIGHT</p>
+      <p class="footer-merry" aria-hidden="true" data-reveal style="--d:.06s">Merry Christmas</p>
+      <h2 class="footer-title" data-reveal style="--d:.12s">圣诞快乐，<span class="script" data-name>你</span>。</h2>
+      <p class="footer-desc" data-reveal style="--d:.18s">今晚的故事就讲到这里。愿你有热汤，有暖灯，有人惦记，也有好梦。</p>
+
+      <div class="footer-actions" data-reveal style="--d:.24s">
+        <button class="btn btn-gold music-cta" id="footerMusicBtn" type="button" aria-pressed="false">
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="music-cta-label">再听一会儿这首歌</span>
+        </button>
+        <a class="btn btn-ghost" href="#postcard">
+          <span>把祝福寄给 TA</span>
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-info" data-reveal style="--d:.3s">
+        <span class="pill pill--countdown pill--ghost">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18 12h3M16.3 7.7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12 8l2.6 4.2L12 16l-2.6-3.8L12 8Z" fill="currentColor"/></svg>
+          <span data-countdown>距离圣诞还有 4 天</span>
+        </span>
+        <span class="footer-date"><span data-year>2026</span> 年 12 月 25 日 · <span data-weekday>星期五</span></span>
+      </div>
+
+      <div class="footer-egg" data-reveal style="--d:.36s">
+        <span class="footer-egg-tag">小彩蛋</span>
+        <p id="eggHint">夜空里最亮的那颗星，轻轻点三下，会有极光。</p>
+        <button class="secret-star secret-star--footer" type="button" aria-label="点亮夜空里的极光">
+          <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><path d="M32 6c1.8 15.4 9.8 23.4 26 26-16.2 2.6-24.2 10.6-26 26-1.8-15.4-9.8-23.4-26-26 16.2-2.6 24.2-10.6 26-26Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 雪落平安夜 · 一份手写的电子心意</span>
+        <span class="footer-credit">音乐《雪落平安夜》为本站原创合成 · 插画均为手绘 SVG</span>
+        <a class="footer-top" href="#top">回到开头
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <p class="footer-bgword" aria-hidden="true">NOËL</p>
+    </div>
+  </footer>
+
+  <audio id="bgm" src="assets/audio/snowfall-christmas.mp3" loop preload="auto"></audio>
+  <canvas class="snow-canvas" id="snowCanvas" aria-hidden="true"></canvas>
+
+  <button class="music-dock" id="musicDock" type="button" aria-pressed="false">
+    <span class="sr-only" id="dockLabel">播放背景音乐《雪落平安夜》</span>
+    <span class="dock-disc" aria-hidden="true">
+      <span class="dock-disc-ring"></span>
+      <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 2.5c.8 5.8 3.9 8.9 9.7 9.7-5.8.8-8.9 3.9-9.7 9.7-.8-5.8-3.9-8.9-9.7-9.7C8.1 11.4 11.2 8.3 12 2.5Z" fill="currentColor"/></svg>
+    </span>
+    <span class="dock-text" aria-hidden="true">
+      <b>雪落平安夜</b>
+      <i id="dockSub">原创 · 八音盒小夜曲</i>
+    </span>
+    <span class="dock-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="dock-play" aria-hidden="true">
+      <svg class="icon-play" viewBox="0 0 24 24" width="16" height="16"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" width="16" height="16"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></svg>
+    </span>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/scenes.js" defer></script>
+  <script src="js/postcard.js" defer></script>
+</body>
+</html>

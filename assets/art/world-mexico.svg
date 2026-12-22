@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none">
+  <defs>
+    <linearGradient id="mxBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241426"/><stop offset=".55" stop-color="#4d1f30"/><stop offset="1" stop-color="#76303a"/>
+    </linearGradient>
+    <radialGradient id="mxGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffc56d" stop-opacity=".62"/><stop offset=".5" stop-color="#f58c55" stop-opacity=".22"/><stop offset="1" stop-color="#f58c55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mxRadish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ec5b7d"/><stop offset=".45" stop-color="#c1305b"/><stop offset="1" stop-color="#7c1b43"/>
+    </linearGradient>
+    <linearGradient id="mxRadish2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f27891"/><stop offset="1" stop-color="#9b2550"/>
+    </linearGradient>
+    <linearGradient id="mxFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7c393e"/><stop offset="1" stop-color="#4a222c"/>
+    </linearGradient>
+    <g id="mxFlag">
+      <path d="M0 0h54v58l-9-8-9 8-9-8-9 8-9-8-9 8Z"/>
+      <circle cx="27" cy="24" r="8" fill="#3a1a2b"/>
+      <path d="M12 12l6 6-6 6ZM42 12l-6 6 6 6ZM27 38l5 6-5 6-5-6Z" fill="#3a1a2b"/>
+    </g>
+    <g id="mxMarigold">
+      <circle cx="0" cy="0" r="17" fill="#e8862c"/>
+      <g fill="#f6b33f"><ellipse cx="0" cy="-13" rx="6.5" ry="9"/><ellipse cx="0" cy="13" rx="6.5" ry="9"/><ellipse cx="-13" cy="0" rx="9" ry="6.5"/><ellipse cx="13" cy="0" rx="9" ry="6.5"/><ellipse cx="9" cy="-9" rx="8" ry="6" transform="rotate(45 9 -9)"/><ellipse cx="-9" cy="-9" rx="8" ry="6" transform="rotate(-45 -9 -9)"/><ellipse cx="9" cy="9" rx="8" ry="6" transform="rotate(-45 9 9)"/><ellipse cx="-9" cy="9" rx="8" ry="6" transform="rotate(45 -9 9)"/></g>
+      <circle cx="0" cy="0" r="6" fill="#8e4023"/><circle cx="0" cy="0" r="3" fill="#f9d36b"/>
+    </g>
+    <g id="mxLeaf"><path d="M0 0c-12-26-6-45 4-58 8 18 8 36-4 58ZM4 0c18-18 30-28 40-30-2 18-16 30-40 30Z" fill="#3f805b"/><path d="M2 -6c2-20 2-34 0-44M8 -4c12-10 20-16 28-20" stroke="#76b381" stroke-width="2" stroke-linecap="round"/></g>
+  </defs>
+
+  <rect width="640" height="520" fill="url(#mxBg)"/>
+  <g fill="#f8e7cc" opacity=".8">
+    <circle cx="48" cy="28" r="1.6"/><circle cx="148" cy="42" r="1.2"/><circle cx="282" cy="24" r="1.8"/><circle cx="396" cy="40" r="1.3"/><circle cx="504" cy="22" r="1.6"/><circle cx="604" cy="46" r="1.2"/><circle cx="182" cy="140" r="1.3" opacity=".6"/><circle cx="470" cy="150" r="1.1" opacity=".6"/>
+  </g>
+  <circle cx="320" cy="290" r="250" fill="url(#mxGlow)"/>
+
+  <!-- colonial church silhouette -->
+  <g fill="#3a1b2b">
+    <path d="M150 380V250h56v-34l28-22 28 22v34h-14v40h112v-46h-16v-28l30-26 30 26v28h-18v46h38v-58l28-24 28 24v58h40v-36l24-20 24 20v36h28v130Z"/>
+  </g>
+  <g fill="#f6b562" opacity=".9">
+    <path d="M186 380v-50c0-16 14-28 28-28s28 12 28 28v50Z" fill="#f0a657" opacity=".55"/>
+    <rect x="256" y="286" width="10" height="17" rx="5"/><rect x="370" y="282" width="10" height="17" rx="5"/><rect x="512" y="290" width="9" height="15" rx="4.5"/>
+    <circle cx="206" cy="272" r="5"/><circle cx="456" cy="285" r="6"/>
+  </g>
+  <path d="M150 380h368v14H150Z" fill="#2c1422"/>
+
+  <!-- floor -->
+  <path d="M0 384h640v136H0Z" fill="url(#mxFloor)"/>
+  <g stroke="#a85a51" stroke-width="2" opacity=".35">
+    <path d="M0 420h640M0 460h640M0 500h640"/>
+    <path d="M80 394l-20 46M190 394l-10 46M310 394l4 46M430 394l14 46M550 394l24 46"/>
+  </g>
+  <ellipse cx="320" cy="462" rx="220" ry="40" fill="#2a121e" opacity=".42"/>
+
+  <!-- papel picado banners -->
+  <g>
+    <path d="M-10 16C120 46 226 34 330 22" stroke="#d5b285" stroke-width="2.2"/>
+    <g>
+      <use href="#mxFlag" transform="translate(22 28) rotate(4)" fill="#efb84c"/>
+      <use href="#mxFlag" transform="translate(84 35) rotate(-2)" fill="#e75b7a"/>
+      <use href="#mxFlag" transform="translate(146 37) rotate(3)" fill="#5cb8ad"/>
+      <use href="#mxFlag" transform="translate(208 34) rotate(-4)" fill="#f08b45"/>
+      <use href="#mxFlag" transform="translate(270 28) rotate(2)" fill="#b47bd0"/>
+    </g>
+    <path d="M322 22C416 34 498 46 650 18" stroke="#d5b285" stroke-width="2.2"/>
+    <g>
+      <use href="#mxFlag" transform="translate(352 24) rotate(-3)" fill="#5cb8ad"/>
+      <use href="#mxFlag" transform="translate(412 32) rotate(2)" fill="#efb84c"/>
+      <use href="#mxFlag" transform="translate(474 36) rotate(-2)" fill="#e75b7a"/>
+      <use href="#mxFlag" transform="translate(536 32) rotate(4)" fill="#f08b45"/>
+      <use href="#mxFlag" transform="translate(594 24) rotate(-4)" fill="#b47bd0"/>
+    </g>
+  </g>
+
+  <!-- warm string lights -->
+  <path d="M150 214C236 254 404 254 492 214" stroke="#f7d28d" stroke-width="2" opacity=".55"/>
+  <g fill="#ffd683"><circle cx="196" cy="233" r="4"/><circle cx="250" cy="244" r="4"/><circle cx="320" cy="248" r="4"/><circle cx="390" cy="244" r="4"/><circle cx="444" cy="233" r="4"/></g>
+  <g fill="#ffd683" opacity=".22"><circle cx="196" cy="233" r="13"/><circle cx="250" cy="244" r="13"/><circle cx="320" cy="248" r="13"/><circle cx="390" cy="244" r="13"/><circle cx="444" cy="233" r="13"/></g>
+
+  <!-- main radish sculpture -->
+  <g transform="translate(320 392)">
+    <!-- pedestal -->
+    <path d="M-86 24h172l-8 42H-78Z" fill="#ead8bd"/>
+    <rect x="-92" y="14" width="184" height="16" rx="5" fill="#f6e7cf"/>
+    <path d="M-74 30h148M-66 46h132M-56 56h112" stroke="#c79878" stroke-width="2.4" opacity=".65"/>
+    <g fill="#b7484c" opacity=".75"><path d="M-60 30l8 10 8-10 8 10 8-10 8 10 8-10 8 10 8-10 8 10 8-10 8 10 8-10 8 10 8-10" fill="none" stroke="#bb6d5e" stroke-width="2"/></g>
+
+    <!-- leaves -->
+    <g transform="translate(0 -166)">
+      <path d="M-20 8C-46-38-74-62-104-64-92-28-62 0-20 8Z" fill="#3f805b"/>
+      <path d="M20 8C44-44 76-72 112-74 98-34 66 0 20 8Z" fill="#357251"/>
+      <path d="M-6 4C-26-52-22-96 0-128 22-88 24-44 6 4Z" fill="#4b9169"/>
+      <path d="M-10 4C-48-22-76-32-104-30-82-2-50 10-14 12Z" fill="#2e6a4c"/>
+      <path d="M10 4C48-22 78-36 110-36 86-4 52 10 14 12Z" fill="#3c7b59"/>
+      <path d="M0 0C0-44 0-80 0-112M-34-10C-52-30-72-46-92-52M36-10C56-34 76-52 98-62" stroke="#86bd8a" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    </g>
+
+    <!-- radish body -->
+    <path d="M-78 -140C-96 -84-58 -22 0 12 58 -22 98 -86 78 -142 66 -182 38 -190 0 -178-38 -190-66 -180-78 -140Z" fill="url(#mxRadish)"/>
+    <path d="M-58 -136C-68 -92-46 -44-12 -14-38 -44-48 -90-38 -134-44 -136-52 -137-58 -136Z" fill="#ff9cae" opacity=".38"/>
+    <path d="M58 -90c10 22 2 48-16 68 4-26 4-48-4-70Z" fill="#6f173b" opacity=".35"/>
+
+    <!-- carved face -->
+    <g>
+      <ellipse cx="-27" cy="-104" rx="8" ry="10" fill="#4b1229"/><ellipse cx="27" cy="-104" rx="8" ry="10" fill="#4b1229"/>
+      <circle cx="-24" cy="-108" r="3" fill="#ffe6d6"/><circle cx="30" cy="-108" r="3" fill="#ffe6d6"/>
+      <path d="M-38 -122q11-9 22-3M16 -125q11-6 22 3" stroke="#5a1530" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-24 -80q24 22 48 0-24 12-48 0Z" fill="#5a1129"/>
+      <path d="M-10 -74q10 8 20 0-10 2-20 0Z" fill="#ff8d9b"/>
+      <ellipse cx="-52" cy="-82" rx="12" ry="8" fill="#ff8fa4" opacity=".55"/><ellipse cx="52" cy="-82" rx="12" ry="8" fill="#ff8fa4" opacity=".55"/>
+    </g>
+
+    <!-- carved flowers -->
+    <g transform="translate(-42 -52)" fill="#ffe2e5">
+      <circle cx="0" cy="-10" r="7"/><circle cx="0" cy="10" r="7"/><circle cx="-10" cy="0" r="7"/><circle cx="10" cy="0" r="7"/><circle cx="0" cy="0" r="5" fill="#f5b454"/>
+    </g>
+    <g transform="translate(42 -56) scale(.85)" fill="#ffe2e5">
+      <circle cx="0" cy="-10" r="7"/><circle cx="0" cy="10" r="7"/><circle cx="-10" cy="0" r="7"/><circle cx="10" cy="0" r="7"/><circle cx="0" cy="0" r="5" fill="#f5b454"/>
+    </g>
+    <path d="M-22 -34q22-16 44 0M-12 2q12-14 24 0" stroke="#ffb6c4" stroke-width="3.4" stroke-linecap="round" opacity=".8"/>
+    <g fill="#ffd2d8" opacity=".8"><circle cx="-60" cy="-54" r="2.2"/><circle cx="58" cy="-40" r="2"/><circle cx="20" cy="-14" r="1.8"/><circle cx="-18" cy="-12" r="1.6"/></g>
+  </g>
+
+  <!-- left small radish sculpture (flower) -->
+  <g transform="translate(112 448)">
+    <ellipse cx="0" cy="22" rx="56" ry="10" fill="#2a121e" opacity=".45"/>
+    <path d="M-46 14h92l-6 22h-80Z" fill="#e5d1b5"/>
+    <path d="M0 -56c-28 6-38 38-26 58 10 14 42 14 52 0 12-20 2-52-26-58Z" fill="url(#mxRadish2)"/>
+    <g transform="translate(-2 -58)">
+      <use href="#mxLeaf" transform="rotate(-32) scale(.55)"/>
+      <use href="#mxLeaf" transform="rotate(30) scale(.6)"/>
+      <use href="#mxLeaf" transform="scale(.7)"/>
+    </g>
+    <g fill="#ffe1e3" transform="translate(0 -8)">
+      <circle cx="0" cy="-9" r="6"/><circle cx="-9" cy="0" r="6"/><circle cx="9" cy="0" r="6"/><circle cx="0" cy="9" r="6"/><circle cx="0" cy="0" r="4.4" fill="#f4b14e"/>
+    </g>
+    <path d="M-16 -32q16-8 32 0" stroke="#5a1530" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- right small radish sculpture (bird) -->
+  <g transform="translate(528 450)">
+    <ellipse cx="0" cy="20" rx="56" ry="10" fill="#2a121e" opacity=".45"/>
+    <path d="M-46 12h92l-6 22h-80Z" fill="#e5d1b5"/>
+    <path d="M-38 4c-8-26 8-58 34-62 24-4 44 22 38 46-4 16-16 22-34 22-16 0-32-2-38-6Z" fill="url(#mxRadish2)"/>
+    <path d="M32 -34c14-8 28-8 42 0-12 10-26 12-42 0Z" fill="#f2a84a"/>
+    <circle cx="22" cy="-32" r="5" fill="#3d1025"/><circle cx="23.5" cy="-33.5" r="1.6" fill="#fff"/>
+    <path d="M-10 -18c14 6 28 4 38-8M-6 0c10 2 18 0 24-6" stroke="#ffc2cd" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+    <path d="M-14 -48c-10-16-4-30 10-38 8 12 8 26 4 40Z" fill="#4b9169"/>
+    <path d="M6 -50c2-16 14-26 28-28-2 14-8 24-20 32Z" fill="#3f805b"/>
+  </g>
+
+  <!-- marigolds -->
+  <use href="#mxMarigold" transform="translate(52 492) scale(1.15)"/>
+  <use href="#mxMarigold" transform="translate(96 504) scale(.8)"/>
+  <use href="#mxMarigold" transform="translate(184 488) scale(.95)"/>
+  <use href="#mxMarigold" transform="translate(216 502) scale(.7)"/>
+  <use href="#mxMarigold" transform="translate(422 490) scale(.85)"/>
+  <use href="#mxMarigold" transform="translate(594 488) scale(1.1)"/>
+  <use href="#mxMarigold" transform="translate(624 504) scale(.72)"/>
+  <use href="#mxLeaf" transform="translate(30 512) scale(.5)"/>
+  <use href="#mxLeaf" transform="translate(612 512) scale(-.5 .5)"/>
+  <!-- confetti -->
+  <g opacity=".85">
+    <rect x="246" y="144" width="8" height="4" rx="1" fill="#f2be4f" transform="rotate(24 246 144)"/>
+    <rect x="388" y="164" width="7" height="4" rx="1" fill="#6ec2b6" transform="rotate(-28 388 164)"/>
+    <rect x="422" y="196" width="8" height="4" rx="1" fill="#f08b9c" transform="rotate(40 422 196)"/>
+    <rect x="196" y="180" width="7" height="4" rx="1" fill="#f08b9c" transform="rotate(-16 196 180)"/>
+    <circle cx="462" cy="126" r="3" fill="#f2be4f"/><circle cx="166" cy="118" r="2.4" fill="#6ec2b6"/>
+  </g>
+</svg>

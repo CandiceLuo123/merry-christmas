@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none">
+  <defs>
+    <linearGradient id="jpSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12162e"/><stop offset=".55" stop-color="#24294e"/><stop offset="1" stop-color="#483a5e"/>
+    </linearGradient>
+    <linearGradient id="jpTable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a342d"/><stop offset="1" stop-color="#2d1918"/>
+    </linearGradient>
+    <linearGradient id="jpBucket" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b63b32"/><stop offset=".5" stop-color="#dc5546"/><stop offset="1" stop-color="#a5312b"/>
+    </linearGradient>
+    <linearGradient id="jpCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#ecd9c0"/>
+    </linearGradient>
+    <radialGradient id="jpWarm" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd68b" stop-opacity=".5"/><stop offset="1" stop-color="#ffd68b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="jpBucketClip"><path d="M160 190h158l-27 210c-1 10-8 16-18 16h-68c-10 0-17-6-18-16Z"/></clipPath>
+    <g id="jpStar"><path d="M0 -9 2.6 -2.8 9 -2.2 4 2 5.6 8.4 0 4.8-5.6 8.4-4 2-9 -2.2-2.6 -2.8Z" fill="currentColor"/></g>
+  </defs>
+
+  <rect width="640" height="520" fill="url(#jpSky)"/>
+  <!-- bokeh city lights -->
+  <g opacity=".8">
+    <circle cx="84" cy="82" r="44" fill="#f4b567" opacity=".23"/>
+    <circle cx="206" cy="128" r="24" fill="#e86f5b" opacity=".24"/>
+    <circle cx="304" cy="62" r="34" fill="#f5d18a" opacity=".18"/>
+    <circle cx="432" cy="98" r="48" fill="#6ad0cf" opacity=".16"/>
+    <circle cx="552" cy="68" r="30" fill="#f4b567" opacity=".26"/>
+    <circle cx="584" cy="176" r="20" fill="#e86f5b" opacity=".28"/>
+    <circle cx="138" cy="198" r="18" fill="#8ecfc9" opacity=".25"/>
+    <circle cx="486" cy="186" r="14" fill="#ffe4ae" opacity=".36"/>
+    <circle cx="62" cy="206" r="10" fill="#ffe4ae" opacity=".4"/>
+    <circle cx="370" cy="18" r="16" fill="#ffe4ae" opacity=".17"/>
+  </g>
+  <!-- skyline -->
+  <g fill="#0d1329" opacity=".85">
+    <path d="M0 332V230h42v-32h36v54h30v-88h54v70h36v-42h48v64h22v-106h18V96h10v54h30v86h40v-60h46v90h34v-126h48v104h30v-50h36v68h34v-93h42v226Z"/>
+  </g>
+  <g fill="#ffd17e" opacity=".8">
+    <rect x="16" y="250" width="6" height="9"/><rect x="30" y="274" width="6" height="9"/><rect x="104" y="228" width="6" height="9"/><rect x="120" y="252" width="6" height="9"/><rect x="166" y="214" width="6" height="9"/><rect x="184" y="238" width="6" height="9"/><rect x="242" y="212" width="6" height="9"/><rect x="264" y="236" width="6" height="9"/><rect x="314" y="202" width="6" height="9"/><rect x="424" y="224" width="6" height="9"/><rect x="444" y="252" width="6" height="9"/><rect x="508" y="196" width="6" height="9"/><rect x="528" y="228" width="6" height="9"/><rect x="592" y="242" width="6" height="9"/>
+  </g>
+  <!-- snow -->
+  <g fill="#eef4ff" opacity=".8">
+    <circle cx="44" cy="42" r="2.2"/><circle cx="116" cy="140" r="1.8"/><circle cx="178" cy="52" r="2"/><circle cx="258" cy="104" r="1.6"/><circle cx="344" cy="144" r="2.1"/><circle cx="408" cy="44" r="1.7"/><circle cx="480" cy="140" r="1.5"/><circle cx="610" cy="124" r="2"/><circle cx="368" cy="66" r="1.2"/><circle cx="78" cy="160" r="1.3"/>
+  </g>
+
+  <!-- curtains -->
+  <path d="M0 0h86c-22 86-28 174-10 286l-26 14C26 190 18 92 0 0Z" fill="#5a2438"/>
+  <path d="M40 0c-12 92-10 190 10 286" stroke="#7d3a50" stroke-width="4" opacity=".7"/>
+  <path d="M640 0h-70c18 82 22 170 6 278l28 18C624 190 628 92 640 0Z" fill="#5a2438"/>
+  <path d="M606 0c10 90 8 186-8 276" stroke="#7d3a50" stroke-width="4" opacity=".7"/>
+
+  <!-- table -->
+  <path d="M0 356C140 344 470 346 640 360V520H0Z" fill="url(#jpTable)"/>
+  <path d="M0 366C160 354 470 354 640 370" stroke="#8e5d4b" stroke-width="3" opacity=".55"/>
+  <ellipse cx="330" cy="420" rx="240" ry="78" fill="url(#jpWarm)"/>
+
+  <!-- bucket glow -->
+  <ellipse cx="240" cy="408" rx="130" ry="18" fill="#140b0b" opacity=".55"/>
+
+  <!-- bucket -->
+  <g>
+    <!-- checkered paper behind chicken -->
+    <path d="M142 190 176 168h158l-28 30Z" fill="#f3e7d5"/>
+    <path d="M158 180h154l-10 12H150Z" fill="#c84338" opacity=".85"/>
+    <!-- fried chicken pieces -->
+    <g>
+      <path d="M176 174c-12-22 10-42 30-32 10-18 36-16 42 4 18-4 32 10 26 28Z" fill="#c6863f"/>
+      <path d="M182 164c2-12 14-20 24-16M220 150c8-8 20-8 26 0" stroke="#e8b76a" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+      <path d="M250 168c-4-20 18-32 34-20 10-8 28 0 30 18Z" fill="#b97634"/>
+      <path d="M258 156c4-8 12-12 20-10" stroke="#e8b76a" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+      <path d="M190 182c2-22 22-30 38-18 8-6 20-2 24 10l4 14Z" fill="#d6974f"/>
+      <path d="M230 180c-2-18 14-28 30-22 12-4 24 6 24 22v6h-54Z" fill="#c17e3a"/>
+    </g>
+    <!-- bucket body -->
+    <path d="M160 190h158l-27 210c-1 10-8 16-18 16h-68c-10 0-17-6-18-16Z" fill="url(#jpBucket)"/>
+    <g clip-path="url(#jpBucketClip)">
+      <path d="M184 190h24l-14 226h-24ZM228 190h24l-10 226h-24ZM272 190h22l-6 226h-22Z" fill="#f6ecdb"/>
+      <path d="M160 190h158v22c-52 10-106 10-158 0Z" fill="#7e231f" opacity=".4"/>
+      <!-- label -->
+      <ellipse cx="239" cy="300" rx="48" ry="46" fill="#f6ecdb"/>
+      <ellipse cx="239" cy="300" rx="40" ry="38" fill="none" stroke="#c23d33" stroke-width="2.5" stroke-dasharray="4 5"/>
+      <circle cx="239" cy="284" r="8" fill="#c23d33"/>
+      <path d="M200 316c12-10 26-10 39-1 13-9 27-9 39 1v14c-12 8-26 8-39-1-13 9-27 9-39 1Z" fill="#2e4b43"/>
+      <text x="239" y="345" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="19" font-weight="700" fill="#b2332c">Christmas</text>
+    </g>
+    <path d="M160 190h158" stroke="#f3d9be" stroke-width="5"/>
+    <ellipse cx="239" cy="190" rx="79" ry="15" fill="none" stroke="#f6ecdb" stroke-width="6"/>
+  </g>
+
+  <!-- cake on a stand -->
+  <g transform="translate(388 260)">
+    <ellipse cx="92" cy="160" rx="122" ry="17" fill="#180d0e" opacity=".5"/>
+    <path d="M84 138h16l10 22H74Z" fill="#bf9558"/>
+    <ellipse cx="92" cy="136" rx="112" ry="22" fill="#e9ddc9"/>
+    <ellipse cx="92" cy="132" rx="112" ry="22" fill="#fbf4e8"/>
+    <ellipse cx="92" cy="130" rx="86" ry="15" fill="#e6d2b8" opacity=".55"/>
+    <!-- cake -->
+    <path d="M22 70c0 18 12 32 12 50 0 8 26 14 58 14s58-6 58-14c0-18 12-32 12-50Z" fill="url(#jpCream)"/>
+    <path d="M28 100c22 8 42-6 62 0 22 8 42-6 66 0v8c-24 10-42 0-64 4-22 4-42-6-64-2Z" fill="#f6d3cc" opacity=".8"/>
+    <path d="M28 116c22 8 42-4 62 2 22 6 42-6 66 0l-6 8c-22 8-40 0-62 2-22 4-40-4-60-4Z" fill="#d95b50"/>
+    <!-- top cream dollops -->
+    <path d="M22 70c0-8 30-16 70-16s70 8 70 16-30 16-70 16S22 78 22 70Z" fill="#fffaf1"/>
+    <g fill="#fffaf1">
+      <circle cx="46" cy="64" r="13"/><circle cx="76" cy="58" r="15"/><circle cx="108" cy="58" r="14"/><circle cx="138" cy="64" r="13"/>
+    </g>
+    <!-- strawberries -->
+    <g fill="#d3393c">
+      <path d="M46 54c-10-10-8-26 8-28 12-12 28-2 26 12 10 8 4 22-8 22-10 10-22 4-26-6Z"/>
+      <path d="M108 48c-9-9-7-23 7-25 10-10 24-2 23 10 8 8 3 20-7 20-9 9-19 4-23-5Z"/>
+      <path d="M78 62c-8-8-6-20 6-22 9-8 21-1 20 9 7 7 3 17-6 17-8 8-16 3-20-4Z"/>
+    </g>
+    <g fill="#f7d8c7" opacity=".9">
+      <circle cx="52" cy="42" r="1.3"/><circle cx="60" cy="48" r="1.2"/><circle cx="114" cy="38" r="1.2"/><circle cx="122" cy="44" r="1.1"/><circle cx="84" cy="52" r="1.2"/><circle cx="92" cy="58" r="1"/>
+    </g>
+    <g fill="#3f7658">
+      <path d="M56 28c-4-6 4-12 10-8 6-6 14 2 8 8-6 4-12 4-18 0ZM116 22c-4-5 3-10 8-7 5-5 12 2 7 7-5 4-10 4-15 0Z"/>
+    </g>
+    <!-- sparkler candle -->
+    <g transform="translate(92 8)">
+      <rect x="-3" y="8" width="6" height="28" rx="3" fill="#e7b96b" transform="rotate(-10)"/>
+      <g class="jpSpark" fill="#ffe4a2">
+        <circle cx="-8" cy="2" r="3"/><circle cx="2" cy="-4" r="3.6"/><circle cx="10" cy="4" r="2.4"/><circle cx="-2" cy="10" r="2.2"/><circle cx="6" cy="-14" r="1.8"/><circle cx="-14" cy="-10" r="1.6"/>
+      </g>
+    </g>
+    <!-- holly on plate -->
+    <g transform="translate(12 132)">
+      <path d="M0 8C-14 2-22 8-26 18-14 22-4 18 0 8ZM14 8c12-8 24-4 30 4-10 8-22 8-30-4Z" fill="#3b7256"/>
+      <circle cx="4" cy="12" r="5" fill="#d3393c"/><circle cx="-8" cy="17" r="4" fill="#d3393c"/>
+    </g>
+  </g>
+
+  <!-- two glasses -->
+  <g transform="translate(488 398)">
+    <path d="M10 0h36l-6 34c-1 6-5 9-12 9s-11-3-12-9Z" fill="#f6e8d5" opacity=".35" stroke="#f8ebd9" stroke-width="2"/>
+    <path d="M13 12h30l-3 22c-1 6-5 9-12 9s-11-3-12-9Z" fill="#f3c566" opacity=".8"/>
+    <path d="M28 43v16M16 61h24" stroke="#f8ebd9" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="20" cy="22" r="2" fill="#fff3c4" opacity=".9"/><circle cx="34" cy="30" r="1.5" fill="#fff3c4" opacity=".8"/>
+  </g>
+  <g transform="translate(532 416)">
+    <path d="M8 0h30l-5 28c-1 5-4 8-10 8s-9-3-10-8Z" fill="#f6e8d5" opacity=".32" stroke="#f8ebd9" stroke-width="2"/>
+    <path d="M11 11h25l-3 17c-1 5-4 8-10 8s-9-3-10-8Z" fill="#e88a83" opacity=".75"/>
+    <path d="M23 37v14M12 52h22" stroke="#f8ebd9" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- sparkles -->
+  <use href="#jpStar" transform="translate(60 110) scale(1.1)" color="#ffe2a1" opacity=".9"/>
+  <use href="#jpStar" transform="translate(356 60) scale(.7)" color="#ffe2a1" opacity=".7"/>
+  <use href="#jpStar" transform="translate(590 310) scale(.8)" color="#ffe2a1" opacity=".8"/>
+</svg>

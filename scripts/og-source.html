@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>OG source</title>
+<style>
+  @font-face { font-family: "Noto Serif SC"; font-style: normal; font-weight: 200 900; src: url("../assets/fonts/noto-serif-sc-normal-400.woff2") format("woff2"); }
+  @font-face { font-family: "Ma Shan Zheng"; font-style: normal; font-weight: 400; src: url("../assets/fonts/ma-shan-zheng-normal-400.woff2") format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 300 700; src: url("../assets/fonts/cormorant-garamond-normal-400.woff2") format("woff2"); }
+  @font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 300 700; src: url("../assets/fonts/cormorant-garamond-italic-400.woff2") format("woff2"); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    position: relative;
+    background:
+      radial-gradient(ellipse 46% 60% at 78% 22%, rgba(46, 122, 98, .62) 0%, rgba(16, 64, 51, .28) 46%, transparent 74%),
+      radial-gradient(ellipse 50% 55% at 8% 92%, rgba(201, 79, 68, .16) 0%, transparent 70%),
+      linear-gradient(158deg, #061612 0%, #081f19 42%, #0b2a22 100%);
+    color: #fbf5e8;
+    font-family: "Noto Serif SC", serif;
+  }
+  .frame {
+    position: absolute; inset: 26px; z-index: 5;
+    border: 1.5px solid rgba(246, 210, 141, .5);
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 6px rgba(6, 22, 18, .4), inset 0 0 0 7px rgba(246, 210, 141, .18);
+  }
+  .stars { position: absolute; inset: 0; }
+  .stars i { position: absolute; border-radius: 50%; background: #fbf5e8; }
+  .moon {
+    position: absolute; right: 108px; top: 84px; width: 172px; height: 172px; border-radius: 50%;
+    background: radial-gradient(circle at 38% 34%, #fff6dc 0%, #fbe3b3 42%, #ecc27e 78%, #d6a25c 100%);
+    box-shadow: 0 0 90px 30px rgba(246, 210, 141, .28), 0 0 200px 70px rgba(246, 210, 141, .10);
+    opacity: .96;
+  }
+  .moon::before, .moon::after { content: ""; position: absolute; border-radius: 50%; background: rgba(190, 140, 80, .26); }
+  .moon::before { width: 34px; height: 34px; left: 34px; top: 44px; }
+  .moon::after { width: 20px; height: 20px; left: 92px; top: 96px; box-shadow: -46px 32px 0 -4px rgba(190, 140, 80, .2); }
+  .spark { position: absolute; color: #f6d28d; }
+  .spark svg { display: block; width: 100%; height: 100%; }
+  .copy { position: absolute; left: 90px; top: 86px; right: 300px; z-index: 2; }
+  .brand { z-index: 6; }
+  .stamp { z-index: 3; }
+  .foot { z-index: 6; }
+  .eyebrow {
+    font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 19px; letter-spacing: .34em;
+    color: #e7b96b; text-transform: uppercase;
+  }
+  .merry {
+    margin-top: 14px;
+    font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 600;
+    font-size: 82px; line-height: 1; letter-spacing: .005em;
+    color: #f6d28d;
+    text-shadow: 0 4px 30px rgba(231, 185, 107, .25);
+  }
+  h1 {
+    margin-top: 6px;
+    font-weight: 900; font-size: 118px; line-height: 1.12; letter-spacing: .04em;
+    color: #fbf5e8;
+    text-shadow: 0 6px 40px rgba(0, 0, 0, .35);
+    white-space: nowrap;
+  }
+  h1 span { color: #f6d28d; }
+  .sub {
+    margin-top: 18px;
+    font-weight: 600; font-size: 34px; letter-spacing: .06em; color: #fbf1dd;
+    white-space: nowrap;
+  }
+  .sub em {
+    font-family: "Ma Shan Zheng", cursive; font-style: normal; font-weight: 400;
+    font-size: 50px; line-height: 1; color: #f0a28e; letter-spacing: .02em;
+    display: inline-block; transform: rotate(-2.4deg) translateY(2px);
+    margin: 0 2px 0 4px;
+  }
+  .rule { margin-top: 34px; display: flex; align-items: center; gap: 16px; color: rgba(246, 210, 141, .62); }
+  .rule i { display: block; width: 66px; height: 1px; background: rgba(246, 210, 141, .55); }
+  .rule span { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 17px; letter-spacing: .3em; color: #e7b96b; }
+  .foot {
+    position: absolute; left: 90px; bottom: 62px; right: 90px;
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 21px; letter-spacing: .08em; color: rgba(251, 245, 232, .82); font-weight: 500;
+  }
+  .foot b { color: #f6d28d; font-weight: 600; }
+  .foot .dots { margin: 0 10px; color: rgba(231, 185, 107, .6); }
+  .pines { position: absolute; left: 0; right: 0; bottom: 0; height: 190px; width: 100%; }
+  .stamp {
+    position: absolute; right: 86px; bottom: 118px; width: 108px; height: 130px;
+    background: #f8efdd; color: #1f4238; transform: rotate(5deg);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .35);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0;
+    text-align: center;
+  }
+  .stamp::before { content: ""; position: absolute; inset: 7px; border: 1.5px dashed rgba(31, 66, 56, .55); }
+  .stamp .s1 { font-size: 22px; color: #c8964d; line-height: 1; }
+  .stamp .s2 { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 46px; line-height: 1; color: #b3423a; }
+  .stamp .s3 { font-family: "Cormorant Garamond", serif; font-weight: 700; font-size: 15px; letter-spacing: .22em; color: #47695c; margin-top: 3px; }
+  .brand { position: absolute; left: 90px; top: 48px; display: flex; align-items: center; gap: 9px; font-size: 17px; font-weight: 700; letter-spacing: .14em; color: #f6d28d; }
+  .brand svg { width: 16px; height: 16px; }
+</style>
+</head>
+<body>
+  <div class="frame"></div>
+  <div class="stars" id="stars"></div>
+  <div class="moon"></div>
+
+  <div class="brand">
+    <svg viewBox="0 0 24 24"><path d="M12 1.5c.9 6.3 4.2 9.6 10.5 10.5-6.3.9-9.6 4.2-10.5 10.5C11.1 16.2 7.8 12.9 1.5 12 7.8 11.1 11.1 7.8 12 1.5Z" fill="currentColor"/></svg>
+    雪落平安夜
+  </div>
+
+  <div class="copy">
+    <div class="eyebrow">A Little Christmas Keepsake</div>
+    <div class="merry">Merry Christmas</div>
+    <h1>圣诞<span>快乐</span></h1>
+    <div class="sub">愿所有<em>温柔</em>，都奔你而来。</div>
+    <div class="rule"><i></i><span>DEC · 25 · 2026</span></div>
+  </div>
+
+  <div class="stamp"><span class="s1">✦</span><span class="s2">25</span><span class="s3">DEC</span></div>
+
+  <svg class="pines" viewBox="0 0 1200 190" preserveAspectRatio="none">
+    <path d="M0 140 C 160 96 300 150 470 122 C 640 96 820 150 1000 118 C 1090 102 1150 108 1200 120 L1200 190 L0 190 Z" fill="#071b16"/>
+    <g fill="#0a241d">
+      <path d="M70 176 L108 112 L146 176 Z M52 176 L70 148 L164 148 L182 176 Z"/>
+      <path d="M1010 178 L1040 126 L1070 178 Z M996 178 L1010 154 L1072 154 L1084 178 Z"/>
+      <path d="M1128 180 L1160 118 L1192 180 Z M1112 180 L1128 152 L1194 152 L1208 180 Z"/>
+    </g>
+    <g fill="#0c2c23">
+      <path d="M196 184 L236 116 L276 184 Z M176 184 L196 150 L296 150 L316 184 Z"/>
+      <path d="M884 184 L922 120 L960 184 Z M864 184 L884 150 L962 150 L980 184 Z"/>
+    </g>
+  </svg>
+
+  <div class="foot">
+    <div><b>一封信</b><span class="dots">·</span>一首歌<span class="dots">·</span>四份小礼物<span class="dots">·</span>一张专属明信片</div>
+    <div style="font-family:'Cormorant Garamond',serif;font-weight:700;letter-spacing:.24em;font-size:16px;color:#e7b96b">SNOWFALL · CHRISTMAS</div>
+  </div>
+
+  <script>
+    (function () {
+      var wrap = document.getElementById('stars');
+      var rects = [
+        [130,120,2.4,.85],[212,64,1.5,.5],[318,150,2,.7],[420,84,1.4,.5],[512,170,1.8,.6],[600,58,1.5,.55],[668,140,2.2,.75],[746,74,1.4,.5],
+        [90,250,1.6,.55],[250,300,1.3,.45],[560,268,2,.6],[716,236,1.6,.5],[960,320,2.2,.7],[1080,256,1.5,.55],[1128,160,2,.65],
+        [892,54,2,.7],[1030,62,1.4,.5],[1136,372,1.6,.5],[64,420,2,.55],[330,398,1.4,.42],[606,352,1.5,.45],[820,392,1.9,.55],[1152,452,1.4,.4],
+        [990,468,1.6,.45],[250,486,1.3,.35],[480,452,1.5,.4],[760,300,1.2,.4],[140,340,1.3,.4],[520,108,1.2,.45],[700,44,1.3,.5]
+      ];
+      var html = '';
+      rects.forEach(function (s) {
+        var warm = Math.random() < .25;
+        html += '<i style="left:' + s[0] + 'px;top:' + s[1] + 'px;width:' + (s[2] * 2) + 'px;height:' + (s[2] * 2) + 'px;opacity:' + s[3] + ';background:' + (warm ? '#fbe3b3' : '#e6f1ec') + '"></i>';
+      });
+      wrap.innerHTML = html;
+    })();
+  </script>
+</body>
+</html>

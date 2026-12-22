@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="fv-bg" cx="72%" cy="18%" r="95%">
+      <stop offset="0" stop-color="#1d5a48"/>
+      <stop offset=".55" stop-color="#0b2a22"/>
+      <stop offset="1" stop-color="#05130f"/>
+    </radialGradient>
+    <radialGradient id="fv-glow" cx="50%" cy="46%" r="50%">
+      <stop offset="0" stop-color="#f6d28d" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#f6d28d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#fv-bg)"/>
+  <rect x="1.2" y="1.2" width="61.6" height="61.6" rx="14" fill="none" stroke="#f6d28d" stroke-opacity=".55" stroke-width="1.6"/>
+  <circle cx="32" cy="31" r="24" fill="url(#fv-glow)"/>
+  <circle cx="48" cy="15" r="3.2" fill="#fbe3b3" opacity=".9"/>
+  <circle cx="48.2" cy="15" r="6.5" fill="none" stroke="#fbe3b3" stroke-opacity=".35" stroke-width="1"/>
+  <path d="M32 9c1.6 12 7.6 18 19.6 19.6C39.6 30.2 33.6 36.2 32 48.2 30.4 36.2 24.4 30.2 12.4 28.6 24.4 27 30.4 21 32 9Z" fill="#f6d28d"/>
+  <path d="M32 17.5c.8 6 3.8 9 9.8 9.8-6 .8-9 3.8-9.8 9.8-.8-6-3.8-9-9.8-9.8 6-.8 9-3.8 9.8-9.8Z" fill="#fff4d6" opacity=".55"/>
+  <g fill="#c94f44">
+    <circle cx="14" cy="48" r="2.2"/>
+    <circle cx="50" cy="48.5" r="1.8"/>
+    <circle cx="22.5" cy="53.5" r="1.4" opacity=".8"/>
+  </g>
+  <path d="M7 55c8-4 17-3 25-1 8-2 17-3 25 1" fill="none" stroke="#b9d8d2" stroke-opacity=".45" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

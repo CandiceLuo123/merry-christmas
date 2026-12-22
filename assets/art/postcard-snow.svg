@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <radialGradient id="psSunHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f6d48f" stop-opacity=".65"/><stop offset="1" stop-color="#f6d48f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="psHillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6e7e9"/><stop offset="1" stop-color="#b8d2d7"/>
+    </linearGradient>
+    <linearGradient id="psHillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3efee"/>
+    </linearGradient>
+    <g id="psTree">
+      <rect x="-3" y="-10" width="6" height="18" fill="#143b45"/>
+      <path d="M0 -134 28 -82H14L38 -38H20L48 4H-48L-20 -38H-38L-14 -82H-28Z" fill="#1c4852"/>
+      <path d="M0 -134 8 -114Q0 -118-8 -114L0 -134ZM-34 -42Q-16 -54 2 -44L14 -42ZM10 -88Q22 -96 34 -84L14 -82Z" fill="#fffdf8" opacity=".9"/>
+      <path d="M-14 -58 14 -64" stroke="#c54b43" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 11"/>
+      <circle cx="-10" cy="-58" r="4" fill="#c54b43"/><circle cx="8" cy="-44" r="3.6" fill="#e3b45f"/><circle cx="14" cy="-84" r="3.4" fill="#c54b43"/>
+    </g>
+  </defs>
+
+  <circle cx="282" cy="150" r="104" fill="url(#psSunHalo)"/>
+  <circle cx="282" cy="150" r="58" fill="#f4d590"/>
+  <circle cx="300" cy="134" r="10" fill="#e9c57c" opacity=".6"/>
+  <circle cx="264" cy="166" r="6" fill="#e9c57c" opacity=".55"/>
+
+  <!-- snowflakes -->
+  <g stroke="#7fa4ad" stroke-width="2.2" stroke-linecap="round" opacity=".7">
+    <path d="M196 88v20M187 93l18 10M187 103l18-10M358 104v16M350 108l16 8M350 116l16-8M226 36v14M219 39l14 8M219 47l14-8"/>
+  </g>
+  <g fill="#7fa4ad" opacity=".55"><circle cx="210" cy="158" r="2.4"/><circle cx="356" cy="190" r="2.6"/><circle cx="332" cy="66" r="2"/><circle cx="238" cy="116" r="1.8"/><circle cx="180" cy="196" r="2"/></g>
+
+  <!-- snowy hills -->
+  <path d="M104 480c30-56 86-82 148-72 58 10 96-6 148-42v114Z" fill="url(#psHillBack)"/>
+  <path d="M72 480c44-42 96-52 154-36 66 18 124 4 174-36v72Z" fill="url(#psHillFront)"/>
+  <path d="M104 480c30-56 86-82 148-72 58 10 96-6 148-42" stroke="#ffffff" stroke-width="3" opacity=".75" fill="none"/>
+
+  <!-- snowy pine cluster -->
+  <use href="#psTree" transform="translate(258 468) scale(.86)"/>
+  <use href="#psTree" transform="translate(318 474) scale(1.14)"/>
+  <use href="#psTree" transform="translate(372 478) scale(.8)"/>
+  <g transform="translate(224 474) scale(.5)"><use href="#psTree"/></g>
+
+  <!-- little red house -->
+  <g transform="translate(150 432)">
+    <rect x="0" y="16" width="40" height="26" fill="#275560"/>
+    <path d="M-7 19 20 0 47 19Z" fill="#fffaf0"/>
+    <rect x="8" y="24" width="9" height="9" fill="#f6d085"/>
+    <rect x="24" y="24" width="9" height="9" fill="#f6d085"/>
+    <rect x="26" y="-8" width="6" height="14" fill="#275560"/>
+    <path d="M29 -12c-4-5 4-8 0-14" stroke="#a9c7cd" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".8"/>
+  </g>
+
+  <!-- hanging red berries foreground -->
+  <g transform="translate(366 446)">
+    <path d="M12 -8c-8-22-4-46 10-66" stroke="#315f67" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <g fill="#c94e46"><circle cx="4" cy="2" r="7"/><circle cx="-8" cy="8" r="5.5"/><circle cx="16" cy="8" r="5"/><circle cx="22" cy="-30" r="5"/></g>
+    <g fill="#315f67"><path d="M8 -22c-10-8-20-10-30-8 6 10 16 14 30 8ZM12 -42c2-12 8-20 18-24 0 12-6 20-18 24Z"/></g>
+  </g>
+
+  <path d="M204 226c1.6 8.5 5 12 13.5 13.5-8.5 1.6-12 5-13.5 13.5-1.6-8.5-5-12-13.5-13.5 8.5-1.6 12-5 13.5-13.5Z" fill="#e7ba6f" opacity=".85"/>
+</svg>

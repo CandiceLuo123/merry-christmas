@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://candiceluo123.github.io/merry-christmas/sitemap.xml

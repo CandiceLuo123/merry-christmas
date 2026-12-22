@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <radialGradient id="pcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffce72" stop-opacity=".62"/><stop offset=".5" stop-color="#ffc267" stop-opacity=".22"/><stop offset="1" stop-color="#ffc267" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pcWax" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f1dfc2"/><stop offset=".5" stop-color="#fff8e9"/><stop offset="1" stop-color="#e3c89f"/>
+    </linearGradient>
+    <linearGradient id="pcBrass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9c6a35"/><stop offset=".45" stop-color="#efc57d"/><stop offset="1" stop-color="#8c5b2d"/>
+    </linearGradient>
+    <linearGradient id="pcFlame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd36f"/><stop offset="1" stop-color="#f2903f"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="288" cy="214" r="156" fill="url(#pcGlow)"/>
+
+  <!-- candle -->
+  <g>
+    <path d="M232 408h112l18 44c2 8-5 16-14 16H228c-9 0-16-8-14-16Z" fill="url(#pcBrass)"/>
+    <ellipse cx="288" cy="408" rx="62" ry="13" fill="#f4d494"/>
+    <ellipse cx="288" cy="404" rx="62" ry="13" fill="#b07a42"/>
+    <ellipse cx="288" cy="398" rx="54" ry="11" fill="url(#pcWax)"/>
+    <rect x="242" y="282" width="92" height="118" rx="14" fill="url(#pcWax)"/>
+    <ellipse cx="288" cy="284" rx="46" ry="12" fill="#fff8ea"/>
+    <path d="M250 288c2 24 1 44 6 60 4-22 2-42 5-60ZM326 288c-1 14 1 30-4 44-2-16-1-30-2-44Z" fill="#ead4b1"/>
+    <path d="M314 292c0 22 4 44 6 68 4-24 2-46 1-68Z" fill="#f7ead2" opacity=".8"/>
+    <rect x="284" y="264" width="8" height="22" rx="3" fill="#4a3a31"/>
+    <!-- flame -->
+    <path class="pc-flame" d="M288 170c25 34 40 54 40 76 0 26-18 44-40 44s-40-18-40-44c0-22 15-42 40-76Z" fill="url(#pcFlame)"/>
+    <path class="pc-flame-core" d="M288 208c11 17 18 28 18 43 0 14-8 23-18 23s-18-9-18-23c0-15 7-26 18-43Z" fill="#fff2ba"/>
+    <ellipse cx="288" cy="284" rx="18" ry="6" fill="#ffd782" opacity=".6"/>
+  </g>
+
+  <!-- holly & pine sprigs around base -->
+  <g transform="translate(288 444)">
+    <g fill="none" stroke="#315c49" stroke-width="6" stroke-linecap="round">
+      <path d="M-20 0C-68-10-108-34-146-70"/>
+      <path d="M24 4C78 0 122-22 164-58"/>
+      <path d="M4 -4C20-34 28-62 30-94"/>
+    </g>
+    <g fill="#315c49">
+      <path d="M-64 -8C-92-12-114-28-126-52-98-46-76-32-64-8ZM-104 -36C-128-36-148-48-160-70-134-66-114-54-104-36ZM-38 -2C-52-22-56-44-48-68-32-48-28-24-38-2ZM62 0C86-10 102-28 108-52 82-42 64-26 62 0ZM100-22C122-28 144-26 164-40 140-44 118-38 100-22ZM44 2C50-22 46-44 32-64 22-42 26-18 44 2ZM18 -42C28-62 26-84 12-104 4-82 6-60 18-42Z"/>
+    </g>
+    <g fill="#f0d9a8" opacity=".55">
+      <path d="M-72 -12C-90-16-104-26-114-42M66 -4C82-12 92-24 98-40" stroke="#f6e3bd" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    </g>
+    <g fill="#b5463c">
+      <circle cx="-42" cy="10" r="11"/><circle cx="-62" cy="20" r="9"/><circle cx="-24" cy="22" r="8"/><circle cx="54" cy="12" r="10"/><circle cx="72" cy="20" r="8"/><circle cx="22" cy="20" r="8.5"/>
+    </g>
+    <g fill="#e8887d" opacity=".7"><circle cx="-46" cy="6" r="3"/><circle cx="50" cy="8" r="2.8"/><circle cx="18" cy="16" r="2.4"/></g>
+  </g>
+
+  <!-- floating sparkles -->
+  <g fill="#d9a45a">
+    <path d="M190 176c1.6 8.5 5 12 13.5 13.5-8.5 1.6-12 5-13.5 13.5-1.6-8.5-5-12-13.5-13.5 8.5-1.6 12-5 13.5-13.5ZM356 240c1.2 6.4 3.8 9 10.2 10.2-6.4 1.2-9 3.8-10.2 10.2-1.2-6.4-3.8-9-10.2-10.2 6.4-1.2 9-3.8 10.2-10.2Z" opacity=".85"/>
+    <circle cx="222" cy="140" r="3"/><circle cx="372" cy="168" r="2.5"/><circle cx="332" cy="146" r="2"/>
+  </g>
+</svg>

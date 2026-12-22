@@ -1,0 +1,8 @@
+# 本地中间产物（体积大，不参与部署；需要时可用 scripts/generate_music.py 重新生成）
+assets/audio/*.wav
+assets/fonts/_fontfaces.css
+scripts/__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

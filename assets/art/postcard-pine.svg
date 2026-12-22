@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" fill="none">
+  <defs>
+    <radialGradient id="ppMoonHalo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#f6d48c" stop-opacity=".34"/><stop offset="1" stop-color="#f6d48c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ppPineHill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#143a31"/><stop offset="1" stop-color="#08201b"/>
+    </linearGradient>
+    <g id="ppPineTree">
+      <rect x="-4" y="-16" width="8" height="24" rx="2" fill="#061b16"/>
+      <path d="M0 -240 42 -168H22L58 -108H32L72 -42H38L84 8H-84L-38 -42H-72L-32 -108H-58L-22 -168H-42Z" fill="#071f19"/>
+      <path d="M0 -240 12 -212Q1 -218-12 -212L0 -240ZM-50 -114H-26L-12 -88C-28 -98-44 -104-50 -114ZM4 -46Q28 -62 66 -40L38 -42H6L4 -46ZM-78 -38Q-44 -54-22 -42L-40 -40Z" fill="#d9c9a6" opacity=".78"/>
+    </g>
+  </defs>
+
+  <circle cx="286" cy="138" r="112" fill="url(#ppMoonHalo)"/>
+  <circle cx="286" cy="138" r="62" fill="#f2d18c"/>
+  <circle cx="306" cy="120" r="11" fill="#e4bf78" opacity=".55"/>
+  <circle cx="266" cy="154" r="7" fill="#e4bf78" opacity=".5"/>
+  <circle cx="292" cy="168" r="4.5" fill="#e4bf78" opacity=".45"/>
+
+  <g fill="#f6e4b8">
+    <circle cx="180" cy="70" r="2"/><circle cx="228" cy="44" r="1.5" opacity=".8"/><circle cx="352" cy="58" r="2.2"/><circle cx="382" cy="118" r="1.4"/><circle cx="198" cy="142" r="1.2" opacity=".7"/><circle cx="360" cy="196" r="1.8" opacity=".8"/>
+  </g>
+  <path d="M202 94c1.6 8.5 5 12 13.5 13.5-8.5 1.6-12 5-13.5 13.5-1.6-8.5-5-12-13.5-13.5 8.5-1.6 12-5 13.5-13.5ZM368 160c1.2 6.4 3.8 9 10.2 10.2-6.4 1.2-9 3.8-10.2 10.2-1.2-6.4-3.8-9-10.2-10.2 6.4-1.2 9-3.8 10.2-10.2Z" fill="#f6e4b8" opacity=".9"/>
+
+  <!-- snowy ground -->
+  <path d="M86 480c26-26 62-38 112-34 50 4 86-12 126-38 26-16 54-24 76-20v92Z" fill="url(#ppPineHill)"/>
+  <path d="M86 480c28-24 64-34 112-30 48 4 86-10 126-36 26-16 54-24 76-20" stroke="#d8c7a2" stroke-width="2.5" opacity=".65" fill="none"/>
+
+  <!-- pine forest -->
+  <use href="#ppPineTree" transform="translate(246 478) scale(.94)"/>
+  <use href="#ppPineTree" transform="translate(338 484) scale(1.24)"/>
+  <use href="#ppPineTree" transform="translate(398 486) scale(.84)"/>
+  <use href="#ppPineTree" transform="translate(186 490) scale(.56)"/>
+  <g fill="#f2d18c"><circle cx="338" cy="306" r="5"/><circle cx="306" cy="362" r="4"/><circle cx="364" cy="392" r="4.5"/><circle cx="246" cy="358" r="3.6"/><circle cx="322" cy="426" r="4"/></g>
+  <g fill="#d95b4d"><circle cx="322" cy="334" r="4.2"/><circle cx="362" cy="350" r="3.6"/><circle cx="252" cy="394" r="3.2"/></g>
+</svg>
